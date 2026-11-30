@@ -4,14 +4,14 @@
 
 <h1 align="center">ChaMi VPN</h1>
 
-<p align="center">
-  <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
-    <img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20APK-125C46?style=for-the-badge&amp;logo=android&amp;logoColor=white" width="200" alt="Скачать APK">
-  </a>
-</p>
-
 <details>
 <summary><strong>English</strong></summary>
+
+<p align="center">
+  <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
+    <img src="https://img.shields.io/badge/Download%20APK-125C46?style=for-the-badge&amp;logo=android&amp;logoColor=white" width="200" alt="Download APK">
+  </a>
+</p>
 
 <p align="center">ChaMi VPN for Android phones, tablets, and TVs.</p>
 
@@ -24,7 +24,7 @@ You need a ChaMi VPN subscription link to connect. If you don't have a subscript
 
 ## Phone and tablet
 
-1. Select the green **Скачать APK** (Download APK) button at the top of this page.
+1. Select **Download APK** at the top of this section.
 2. Open the downloaded APK and tap **Install**. You can find it in **Downloads**. If Android asks for permission, open **Settings** from that prompt, allow installs from the browser or file manager you used to open the APK, then return to the installer.
 3. Copy your subscription link, open **ChaMi VPN**, and tap **Paste from clipboard**. To type the link, choose **Enter manually**. Tap the round power button. The first time you connect, approve the Android VPN request and wait for **Connected**.
 
@@ -56,6 +56,12 @@ To transfer your subscription, have a phone ready with your subscription already
 <details open>
 <summary><strong>Русский</strong></summary>
 
+<p align="center">
+  <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
+    <img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20APK-125C46?style=for-the-badge&amp;logo=android&amp;logoColor=white" width="200" alt="Скачать APK">
+  </a>
+</p>
+
 <p align="center">ChaMi VPN для телефонов, планшетов и телевизоров на Android.</p>
 
 <p align="center">
@@ -67,7 +73,7 @@ To transfer your subscription, have a phone ready with your subscription already
 
 ## Телефон и планшет
 
-1. Нажмите **Скачать APK** вверху страницы.
+1. Нажмите **Скачать APK** вверху раздела.
 2. Откройте скачанный APK и нажмите **Установить**. Файл можно найти в папке **Загрузки**. Если Android попросит разрешение, откройте **Настройки** из этого сообщения, разрешите установку для браузера или файлового менеджера, из которого открыли APK, и вернитесь к установке.
 3. Откройте **ChaMi VPN**, скопируйте ссылку на подписку и нажмите **Вставить из буфера**. Для ручного ввода выберите **Ввести вручную**. Нажмите круглую кнопку питания. При первом подключении подтвердите системный запрос VPN и дождитесь статуса **Подключен**.
 
