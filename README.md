@@ -1,3 +1,5 @@
+<p align="center"><strong>Русский</strong> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <img src="assets/chami-logo.png" width="104" alt="Логотип ChaMi VPN">
 </p>
