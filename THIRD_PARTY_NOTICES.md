@@ -4,7 +4,7 @@
 
 Для предыдущего выпуска 0.1.0 доступны [исходники обвязки и инструкция по пересборке](core/0.1.0/) и [лицензионные уведомления для этого выпуска](https://github.com/chami-vpn/chami-android/blob/7efb9ebe5ad260e6c1ba6bcb275d25cf03d8119e/THIRD_PARTY_NOTICES.md).
 
-Для выпуска 0.1.1 доступны [исходники обвязки и инструкция по пересборке](core/0.1.1/) и [лицензионные уведомления](https://github.com/chami-vpn/chami-android/blob/v0.1.1/THIRD_PARTY_NOTICES.md).
+Для выпуска 0.1.1 доступны [исходники обвязки и инструкция по пересборке](core/0.1.1/) и [лицензионные уведомления](https://github.com/chami-vpn/chami-android/blob/2bbe205b152bb869896517bd6f13cf70ecee8341/THIRD_PARTY_NOTICES.md).
 
 ## Ядро и обвязка Android
 
