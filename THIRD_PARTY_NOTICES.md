@@ -1,6 +1,6 @@
 # Лицензии сторонних компонентов ChaMi VPN для Android
 
-Сведения ниже относятся к Android 0.1.2. Авторские права на сторонние компоненты сохраняются за их правообладателями. Тексты лицензий находятся в папке [licenses](licenses/).
+Сведения ниже относятся к Android 0.1.3. Авторские права на сторонние компоненты сохраняются за их правообладателями. Тексты лицензий находятся в папке [licenses](licenses/).
 
 Для предыдущего выпуска 0.1.0 доступны [исходники обвязки и инструкция по пересборке](core/0.1.0/) и [лицензионные уведомления для этого выпуска](https://github.com/chami-vpn/chami-android/blob/7efb9ebe5ad260e6c1ba6bcb275d25cf03d8119e/THIRD_PARTY_NOTICES.md).
 
@@ -8,8 +8,8 @@
 
 ## Ядро и обвязка Android
 
-- **Xray-core** — Mozilla Public License 2.0 ([текст](licenses/MPL-2.0.txt)). ChaMi VPN включает изменённую версию ядра из публичного форка. [Исходный проект](https://github.com/XTLS/Xray-core) · [Исходный код ядра для 0.1.2, коммит `2aebf9b6f682`](https://github.com/chami-vpn/chami-core/tree/2aebf9b6f682626c964222b2b9db1badaaeb85b3).
-- **AndroidLibXrayLite** — GNU Lesser General Public License v3.0. Изменённая обвязка на основе AndroidLibXrayLite входит в APK в составе `libgojni.so`. [Исходники обвязки для Android 0.1.2, скрипты сборки и инструкция по перепаковке APK](core/0.1.2/). [Исходный проект](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959) · [LGPL‑3.0](licenses/LGPL-3.0.txt) · [GPL‑3.0](licenses/GPL-3.0.txt).
+- **Xray-core** — Mozilla Public License 2.0 ([текст](licenses/MPL-2.0.txt)). ChaMi VPN включает изменённую версию ядра из публичного форка. [Исходный проект](https://github.com/XTLS/Xray-core) · [Исходный код ядра для 0.1.3, коммит `2aebf9b6f682`](https://github.com/chami-vpn/chami-core/tree/2aebf9b6f682626c964222b2b9db1badaaeb85b3).
+- **AndroidLibXrayLite** — GNU Lesser General Public License v3.0. Изменённая обвязка на основе AndroidLibXrayLite входит в APK в составе `libgojni.so`. [Исходники обвязки и скрипты сборки из 0.1.2, используемые в 0.1.3](core/0.1.2/). [Исходный проект](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959) · [LGPL‑3.0](licenses/LGPL-3.0.txt) · [GPL‑3.0](licenses/GPL-3.0.txt).
 - **Go**, © The Go Authors — стандартная библиотека и среда выполнения Go 1.27.4. [Лицензионное уведомление Go](licenses/Go-BSD-3-Clause.txt). [Тексты лицензий и уведомлений зависимостей Go](core/0.1.2/Go-dependency-notices.txt).
 
 ## Данные маршрутизации
@@ -19,4 +19,4 @@
 ## Библиотеки Android и изображения
 
 - Библиотеки AndroidX, Jetpack Compose, CameraX и другие зависимости перечислены в [списке артефактов релизной сборки](licenses/Android-runtime-dependencies.md). Сопроводительные файлы собраны в [Android-dependency-notices.txt](licenses/Android-dependency-notices.txt). [Текст Apache License 2.0](licenses/Apache-2.0.txt).
-- Изображения флагов предоставлены [Flagpedia.net](https://flagpedia.net/download) через [FlagCDN](https://flagcdn.com/).
+- Большинство круглых флагов основано на квадратных изображениях из [Flag Icons](https://github.com/lipis/flag-icons/tree/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/1x1), которые распространяются по [лицензии MIT](licenses/Flag-Icons-MIT.txt). Некоторые варианты сохранены из прежнего набора ChaMi на основе [Flagpedia.net](https://flagpedia.net/download) через [FlagCDN](https://flagcdn.com/). Флаги Сейшельских Островов, Тонги и США перерисованы для круглого формата.
