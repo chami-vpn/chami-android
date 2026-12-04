@@ -12,7 +12,7 @@
   </a>
 </p>
 
-<p align="center">ChaMi VPN for Android phones, tablets, and TVs.</p>
+<p align="center">ChaMi VPN for phones, tablets, and TVs running Android 8.0 or later. <a href="https://github.com/chami-vpn/chami-android/releases/latest">What’s new</a></p>
 
 <p align="center">
   <strong>Phone and tablet</strong> · <a href="#phone-and-tablet">Instructions</a><br>
@@ -41,9 +41,9 @@ To transfer your subscription, have a phone ready with your subscription already
 
 ### Transfer your subscription with a QR code
 
-1. Open **ChaMi VPN** on your TV and leave the subscription QR code on screen.
+1. Open **ChaMi VPN** on your TV. If prompted, allow access to the local network and leave the subscription QR code on screen.
 2. On your phone, open ChaMi VPN and go to **Subscription → Share subscription → Send to TV**.
-3. Point your phone's camera at the QR code. Allow camera access if prompted. Tap **Send** and wait for the ChaMi VPN home screen to appear on your TV.
+3. Point your phone's camera at the QR code. Allow camera access if prompted. If ChaMi VPN asks you to turn off another VPN on your phone, turn it off and scan again. Tap **Send** and wait for the ChaMi VPN home screen to appear on your TV.
 4. On your TV, highlight the round power button and press **OK** on the remote. The first time you connect, approve the Android VPN request and wait for **Connected**.
 
 ---
