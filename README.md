@@ -30,6 +30,8 @@ You need a subscription link to connect. If you don't have a subscription yet, v
 
 If your Remnawave panel offers a link that opens ChaMi VPN, tap it to import the subscription directly. Confirm the replacement if prompted.
 
+With automatic subscription updates enabled, ChaMi VPN checks your subscription when the app starts while the VPN is off. While connected, it checks on your provider’s schedule or once an hour by default. The first time you change the app routing mode, ChaMi VPN asks you to confirm.
+
 ## TV
 
 To transfer your subscription, have a phone ready with your subscription already added to ChaMi VPN. Connect the phone and TV to the same router. Either device can use Wi-Fi or a wired connection to that router.
@@ -80,6 +82,8 @@ To transfer your subscription, have a phone ready with your subscription already
 3. Откройте **ChaMi VPN**, скопируйте ссылку на подписку и нажмите **Вставить из буфера**. Для ручного ввода выберите **Ввести вручную**. Нажмите круглую кнопку питания. При первом подключении подтвердите системный запрос VPN и дождитесь статуса **Подключен**.
 
 Если в панели Remnawave есть ссылка для открытия в ChaMi VPN, нажмите её, чтобы добавить подписку напрямую. Если приложение спросит, подтвердите замену текущей подписки.
+
+Если включено автообновление подписки, при выключенном VPN ChaMi VPN проверяет её при новом запуске приложения. При подключённом VPN подписка проверяется по расписанию провайдера или раз в час по умолчанию. При первой смене режима маршрутизации приложений ChaMi VPN просит подтвердить выбор.
 
 ## Телевизор
 
