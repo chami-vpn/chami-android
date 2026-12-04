@@ -19,13 +19,15 @@
   <strong>TV</strong> · <a href="#tv">Instructions</a>
 </p>
 
-You need a ChaMi VPN subscription link to connect. If you don't have a subscription yet, visit the [ChaMi VPN website](https://chama.cc).
+You need a subscription link to connect. If you don't have a subscription yet, visit the [ChaMi VPN website](https://chama.cc).
 
 ## Phone and tablet
 
 1. Select **Download APK** at the top of this page.
 2. Open the downloaded APK and tap **Install**. You can find it in **Downloads**. If Android asks for permission, open **Settings** from that prompt, allow installs from the browser or file manager you used to open the APK, then return to the installer.
 3. Copy your subscription link, open **ChaMi VPN**, and tap **Paste from clipboard**. To type the link, choose **Enter manually**. Tap the round power button. The first time you connect, approve the Android VPN request and wait for **Connected**.
+
+If your Remnawave panel offers a link that opens ChaMi VPN, tap it to import the subscription directly. Confirm the replacement if prompted.
 
 ## TV
 

@@ -1,6 +1,6 @@
 # Лицензии сторонних компонентов ChaMi VPN для Android
 
-Сведения ниже относятся к Android 0.2.0. Авторские права на сторонние компоненты сохраняются за их правообладателями. Тексты лицензий находятся в папке [licenses](licenses/).
+Сведения ниже относятся к Android 0.2.1. Авторские права на сторонние компоненты сохраняются за их правообладателями. Тексты лицензий находятся в папке [licenses](licenses/).
 
 Для выпуска 0.1.0 доступны [исходники обвязки и инструкция по пересборке](core/0.1.0/) и [лицензионные уведомления для этого выпуска](https://github.com/chami-vpn/chami-android/blob/7efb9ebe5ad260e6c1ba6bcb275d25cf03d8119e/THIRD_PARTY_NOTICES.md).
 
@@ -10,10 +10,12 @@
 
 Для выпуска 0.1.4 доступны [инструкция по пересборке](core/0.1.4/) и [лицензионные уведомления](https://github.com/chami-vpn/chami-android/blob/c44acce65839fcd15d48d714eb8d685bc79a4a5f/THIRD_PARTY_NOTICES.md).
 
+Для выпуска 0.2.0 доступны [инструкция по пересборке](core/0.2.0/) и [лицензионные уведомления](https://github.com/chami-vpn/chami-android/blob/9157690a1cc180fabbf083bfd0dfc9d351a75249/THIRD_PARTY_NOTICES.md).
+
 ## Ядро и обвязка Android
 
-- **Xray-core** — Mozilla Public License 2.0 ([текст](licenses/MPL-2.0.txt)). ChaMi VPN включает изменённую версию ядра из публичного форка. [Исходный проект](https://github.com/XTLS/Xray-core) · [Исходный код ядра для 0.2.0, коммит `46dd682efc7f`](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d).
-- **AndroidLibXrayLite** — GNU Lesser General Public License v3.0. Изменённая обвязка на основе AndroidLibXrayLite входит в APK в составе `libgojni.so`. [Исходники обвязки](core/0.1.4/android/native/) · [Скрипты сборки](core/0.1.4/tools/) · [Инструкция по перепаковке APK 0.2.0](core/0.2.0/). [Исходный проект](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959) · [LGPL‑3.0](licenses/LGPL-3.0.txt) · [GPL‑3.0](licenses/GPL-3.0.txt).
+- **Xray-core** — Mozilla Public License 2.0 ([текст](licenses/MPL-2.0.txt)). ChaMi VPN включает изменённую версию ядра из публичного форка. [Исходный проект](https://github.com/XTLS/Xray-core) · [Исходный код ядра для 0.2.1, коммит `46dd682efc7f`](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d).
+- **AndroidLibXrayLite** — GNU Lesser General Public License v3.0. Изменённая обвязка на основе AndroidLibXrayLite входит в APK в составе `libgojni.so`. [Исходники обвязки](core/0.1.4/android/native/) · [Скрипты сборки](core/0.1.4/tools/) · [Инструкция по перепаковке APK 0.2.1](core/0.2.1/). [Исходный проект](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959) · [LGPL‑3.0](licenses/LGPL-3.0.txt) · [GPL‑3.0](licenses/GPL-3.0.txt).
 - **Go**, © The Go Authors — стандартная библиотека и среда выполнения Go 1.27.4. [Лицензионное уведомление Go](licenses/Go-BSD-3-Clause.txt). [Тексты лицензий и уведомлений зависимостей общей Go-обвязки](core/0.1.4/Go-dependency-notices.txt).
 
 ## Данные маршрутизации
