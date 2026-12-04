@@ -20,13 +20,15 @@
   <strong>TV</strong> · <a href="#tv">Instructions</a>
 </p>
 
-You need a ChaMi VPN subscription link to connect. If you don't have a subscription yet, visit the [ChaMi VPN website](https://chama.cc).
+You need a subscription link to connect. If you don't have a subscription yet, visit the [ChaMi VPN website](https://chama.cc).
 
 ## Phone and tablet
 
 1. Select **Download APK** at the top of this section.
 2. Open the downloaded APK and tap **Install**. You can find it in **Downloads**. If Android asks for permission, open **Settings** from that prompt, allow installs from the browser or file manager you used to open the APK, then return to the installer.
 3. Copy your subscription link, open **ChaMi VPN**, and tap **Paste from clipboard**. To type the link, choose **Enter manually**. Tap the round power button. The first time you connect, approve the Android VPN request and wait for **Connected**.
+
+If your Remnawave panel offers a link that opens ChaMi VPN, tap it to import the subscription directly. Confirm the replacement if prompted.
 
 ## TV
 
@@ -69,13 +71,15 @@ To transfer your subscription, have a phone ready with your subscription already
   <strong>Телевизор</strong> · <a href="#телевизор">Инструкция</a>
 </p>
 
-Для подключения нужна ссылка на подписку ChaMi VPN. Если подписки ещё нет, начните с [сайта ChaMi VPN](https://chama.cc).
+Для подключения нужна ссылка на подписку. Если подписки ещё нет, начните с [сайта ChaMi VPN](https://chama.cc).
 
 ## Телефон и планшет
 
 1. Нажмите **Скачать APK** вверху раздела.
 2. Откройте скачанный APK и нажмите **Установить**. Файл можно найти в папке **Загрузки**. Если Android попросит разрешение, откройте **Настройки** из этого сообщения, разрешите установку для браузера или файлового менеджера, из которого открыли APK, и вернитесь к установке.
 3. Откройте **ChaMi VPN**, скопируйте ссылку на подписку и нажмите **Вставить из буфера**. Для ручного ввода выберите **Ввести вручную**. Нажмите круглую кнопку питания. При первом подключении подтвердите системный запрос VPN и дождитесь статуса **Подключен**.
+
+Если в панели Remnawave есть ссылка для открытия в ChaMi VPN, нажмите её, чтобы добавить подписку напрямую. Если приложение спросит, подтвердите замену текущей подписки.
 
 ## Телевизор
 
