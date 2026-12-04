@@ -28,8 +28,6 @@ You need a subscription link to connect. If you don't have a subscription yet, v
 2. Open the downloaded APK and tap **Install**. You can find it in **Downloads**. If Android asks for permission, open **Settings** from that prompt, allow installs from the browser or file manager you used to open the APK, then return to the installer.
 3. Copy your subscription link, open **ChaMi VPN**, and tap **Paste from clipboard**. To type the link, choose **Enter manually**. Tap the round power button. The first time you connect, approve the Android VPN request and wait for **Connected**.
 
-If your Remnawave panel offers a link that opens ChaMi VPN, tap it to import the subscription directly. Confirm the replacement if prompted.
-
 With automatic subscription updates enabled, ChaMi VPN checks your subscription when the app starts while the VPN is off. While connected, it checks on your provider’s schedule or once an hour by default. When you switch away from automatic app routing, ChaMi VPN asks you to confirm for your current subscription. You can switch back to automatic mode without confirmation.
 
 ## TV
@@ -80,8 +78,6 @@ To transfer your subscription, have a phone ready with your subscription already
 1. Нажмите **Скачать APK** вверху раздела.
 2. Откройте скачанный APK и нажмите **Установить**. Файл можно найти в папке **Загрузки**. Если Android попросит разрешение, откройте **Настройки** из этого сообщения, разрешите установку для браузера или файлового менеджера, из которого открыли APK, и вернитесь к установке.
 3. Откройте **ChaMi VPN**, скопируйте ссылку на подписку и нажмите **Вставить из буфера**. Для ручного ввода выберите **Ввести вручную**. Нажмите круглую кнопку питания. При первом подключении подтвердите системный запрос VPN и дождитесь статуса **Подключен**.
-
-Если в панели Remnawave есть ссылка для открытия в ChaMi VPN, нажмите её, чтобы добавить подписку напрямую. Если приложение спросит, подтвердите замену текущей подписки.
 
 Если включено автообновление подписки, при выключенном VPN ChaMi VPN проверяет её при новом запуске приложения. При подключённом VPN подписка проверяется по расписанию провайдера или раз в час по умолчанию. При выходе из автоматического режима маршрутизации ChaMi VPN просит подтвердить выбор для текущей подписки. Вернуться в автоматический режим можно без подтверждения.
 
