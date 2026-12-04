@@ -29,7 +29,7 @@ You need a subscription link to connect. If you don't have a subscription yet, v
 
 If your Remnawave panel offers a link that opens ChaMi VPN, tap it to import the subscription directly. Confirm the replacement if prompted.
 
-With automatic subscription updates enabled, ChaMi VPN checks your subscription when the app starts while the VPN is off. While connected, it checks on your provider’s schedule or once an hour by default. The first time you change the app routing mode, ChaMi VPN asks you to confirm.
+With automatic subscription updates enabled, ChaMi VPN checks your subscription when the app starts while the VPN is off. While connected, it checks on your provider’s schedule or once an hour by default. When you switch away from automatic app routing, ChaMi VPN asks you to confirm for your current subscription. You can switch back to automatic mode without confirmation.
 
 ## TV
 
