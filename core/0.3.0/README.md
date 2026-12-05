@@ -1,6 +1,6 @@
 # Go-обвязка ядра ChaMi VPN для Android 0.3.0
 
-В APK **0.3.0** используется та же [Go-обвязка](../0.2.6/android/native/), что и в выпуске **0.2.6**. В её [go.mod](../0.2.6/android/native/go.mod) и [go.sum](../0.2.6/android/native/go.sum) зафиксированы зависимости, включая [Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6). [Лицензии и уведомления для 0.3.0](../../THIRD_PARTY_NOTICES.md)
+В APK **0.3.0** используется та же [Go-обвязка](../0.2.6/android/native/), что и в выпуске **0.2.6**. В её [go.mod](../0.2.6/android/native/go.mod) и [go.sum](../0.2.6/android/native/go.sum) зафиксированы зависимости, включая [Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6). [Лицензии и уведомления для 0.3.0](https://github.com/chami-vpn/chami-android/blob/dce1f6fbdbc63d8eece12d8dfce6c861da4fb512/THIRD_PARTY_NOTICES.md)
 
 ## Соберите библиотеку
 
