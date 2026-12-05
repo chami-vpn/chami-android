@@ -8,6 +8,7 @@
 <summary><strong>English</strong></summary>
 
 <p align="center">
+  <br>
   <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
     <img src="https://img.shields.io/badge/Download%20APK-125C46?style=for-the-badge&amp;logo=android&amp;logoColor=white" width="200" alt="Download APK">
   </a>
@@ -57,6 +58,7 @@ To transfer your subscription, have a phone ready with your subscription already
 <summary><strong>Русский</strong></summary>
 
 <p align="center">
+  <br>
   <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
     <img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20APK-125C46?style=for-the-badge&amp;logo=android&amp;logoColor=white" width="200" alt="Скачать APK">
   </a>
