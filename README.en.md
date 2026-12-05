@@ -12,12 +12,14 @@
   </a>
 </p>
 
-<p align="center">ChaMi VPN for phones, tablets, and TVs running Android 8.0 or later. <a href="https://github.com/chami-vpn/chami-android/releases/latest">What’s new</a></p>
+<p align="center">ChaMi VPN 0.3.0 for phones, tablets, and TVs running Android 8.0 or later. <a href="https://github.com/chami-vpn/chami-android/releases/latest">What’s new</a></p>
 
 <p align="center">
   <strong>Phone and tablet</strong> · <a href="#phone-and-tablet">Instructions</a><br>
   <strong>TV</strong> · <a href="#tv">Instructions</a>
 </p>
+
+In 0.3.0, the server card on your phone shows latency again, and the connection timer has larger digits.
 
 You need a subscription link to connect. If you don't have a subscription yet, visit the [ChaMi VPN website](https://chama.cc).
 

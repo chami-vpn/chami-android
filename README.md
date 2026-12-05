@@ -13,12 +13,14 @@
   </a>
 </p>
 
-<p align="center">ChaMi VPN for phones, tablets, and TVs running Android 8.0 or later. <a href="https://github.com/chami-vpn/chami-android/releases/latest">What’s new</a></p>
+<p align="center">ChaMi VPN 0.3.0 for phones, tablets, and TVs running Android 8.0 or later. <a href="https://github.com/chami-vpn/chami-android/releases/latest">What’s new</a></p>
 
 <p align="center">
   <strong>Phone and tablet</strong> · <a href="#phone-and-tablet">Instructions</a><br>
   <strong>TV</strong> · <a href="#tv">Instructions</a>
 </p>
+
+In 0.3.0, the server card on your phone shows latency again, and the connection timer has larger digits.
 
 You need a subscription link to connect. If you don't have a subscription yet, visit the [ChaMi VPN website](https://chama.cc).
 
@@ -62,12 +64,14 @@ To transfer your subscription, have a phone ready with your subscription already
   </a>
 </p>
 
-<p align="center">ChaMi VPN для телефонов, планшетов и телевизоров с Android 8.0 и новее. <a href="https://github.com/chami-vpn/chami-android/releases/latest">Что нового</a></p>
+<p align="center">ChaMi VPN 0.3.0 для телефонов, планшетов и телевизоров с Android 8.0 и новее. <a href="https://github.com/chami-vpn/chami-android/releases/latest">Что нового</a></p>
 
 <p align="center">
   <strong>Телефон и планшет</strong> · <a href="#телефон-и-планшет">Инструкция</a><br>
   <strong>Телевизор</strong> · <a href="#телевизор">Инструкция</a>
 </p>
+
+В версии 0.3.0 на телефоне в карточке сервера снова видна задержка, а цифры таймера подключения стали крупнее.
 
 Для подключения нужна ссылка на подписку. Если подписки ещё нет, начните с [сайта ChaMi VPN](https://chama.cc).
 
