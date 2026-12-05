@@ -20,8 +20,6 @@
   <strong>TV</strong> · <a href="#tv">Instructions</a>
 </p>
 
-In 0.3.0, the server card on your phone shows latency again, and the connection timer has larger digits.
-
 You need a subscription link to connect. If you don't have a subscription yet, visit the [ChaMi VPN website](https://chama.cc).
 
 ## Phone and tablet
@@ -70,8 +68,6 @@ To transfer your subscription, have a phone ready with your subscription already
   <strong>Телефон и планшет</strong> · <a href="#телефон-и-планшет">Инструкция</a><br>
   <strong>Телевизор</strong> · <a href="#телевизор">Инструкция</a>
 </p>
-
-В версии 0.3.0 на телефоне в карточке сервера снова видна задержка, а цифры таймера подключения стали крупнее.
 
 Для подключения нужна ссылка на подписку. Если подписки ещё нет, начните с [сайта ChaMi VPN](https://chama.cc).
 
