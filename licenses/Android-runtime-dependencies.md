@@ -1,4 +1,4 @@
-# Зависимости Android 0.2.3
+# Зависимости Android 0.3.0
 
 Артефакты из конфигурации Gradle `releaseRuntimeClasspath`. Оптимизация релизной сборки может исключать часть кода. Сопроводительные тексты из артефактов собраны в [Android-dependency-notices.txt](Android-dependency-notices.txt).
 
