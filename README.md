@@ -14,7 +14,7 @@
   </a>
 </p>
 
-<p align="center">ChaMi VPN 0.3.0 for phones, tablets, and TVs running Android 8.0 or later. <a href="https://github.com/chami-vpn/chami-android/releases/latest">What’s new</a></p>
+<p align="center">ChaMi VPN for phones, tablets, and TVs running Android 8.0 or later. <a href="https://github.com/chami-vpn/chami-android/releases/latest">What’s new</a></p>
 
 <p align="center">
   <strong>Phone and tablet</strong> · <a href="#phone-and-tablet">Instructions</a><br>
@@ -64,7 +64,7 @@ To transfer your subscription, have a phone ready with your subscription already
   </a>
 </p>
 
-<p align="center">ChaMi VPN 0.3.0 для телефонов, планшетов и телевизоров с Android 8.0 и новее. <a href="https://github.com/chami-vpn/chami-android/releases/latest">Что нового</a></p>
+<p align="center">ChaMi VPN для телефонов, планшетов и телевизоров с Android 8.0 и новее. <a href="https://github.com/chami-vpn/chami-android/releases/latest">Что нового</a></p>
 
 <p align="center">
   <strong>Телефон и планшет</strong> · <a href="#телефон-и-планшет">Инструкция</a><br>
