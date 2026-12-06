@@ -33,7 +33,7 @@ On your phone, you can choose a server, check its latency, and refresh your subs
 
 If a subscription update reorders the servers, the list keeps your scroll position. In-app notifications appear in the same place on every tab.
 
-On a tablet, the VPN button sits above the server list in both portrait and landscape. Scroll the list to find your server.
+On a tablet, the VPN button sits above the server list in both portrait and landscape. If you prefer a larger button in landscape, choose a larger size under **Button size**. The server list stays visible below it.
 
 ## TV
 
@@ -89,7 +89,7 @@ To transfer your subscription, have a phone ready with your subscription already
 
 Если после обновления подписки серверы поменяются местами, список сохранит позицию прокрутки. Уведомления приложения появляются в одном и том же месте на всех вкладках.
 
-На планшете кнопка VPN расположена над списком серверов и в книжной, и в альбомной ориентации. Прокрутите список, чтобы найти нужный сервер.
+На планшете кнопка VPN расположена над списком серверов и в книжной, и в альбомной ориентации. Если в альбомной ориентации удобнее пользоваться крупной кнопкой, увеличьте её в настройке **Размер кнопки**. Список серверов останется виден под ней.
 
 ## Телевизор
 
