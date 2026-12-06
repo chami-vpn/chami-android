@@ -1,6 +1,8 @@
 # Ядро ChaMi VPN для Android
 
-Для текущего выпуска **0.3.8** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.8/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
+Для текущего выпуска **0.3.9** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.9/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
+
+Для выпуска **0.3.8** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.8/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
 
 Для выпуска **0.3.7** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.7/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
 

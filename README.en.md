@@ -31,7 +31,7 @@ On your phone, you can choose a server, check its latency, and refresh your subs
 
 If a subscription update reorders the servers, the list keeps your scroll position. In-app notifications appear in the same place on every tab.
 
-On a tablet, the VPN button sits above the server list in both portrait and landscape. Scroll the list to find your server.
+On a tablet, the VPN button sits above the server list in both portrait and landscape. If you prefer a larger button in landscape, choose a larger size under **Button size**. The server list stays visible below it.
 
 ## TV
 
