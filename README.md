@@ -31,6 +31,8 @@ You need a subscription link to connect. If you don't have a subscription yet, v
 
 On your phone, you can choose a server, check its latency, and refresh your subscription from the home screen. To view subscription details, open the **Subscription** tab and tap **Information**.
 
+If a subscription update reorders the servers, the list keeps your scroll position. In-app notifications appear in the same place on every tab.
+
 ## TV
 
 To transfer your subscription, have a phone ready with your subscription already added to ChaMi VPN. Connect the phone and TV to the same router. Either device can use Wi-Fi or a wired connection to that router.
@@ -82,6 +84,8 @@ To transfer your subscription, have a phone ready with your subscription already
 3. Откройте **ChaMi VPN**, скопируйте ссылку на подписку и нажмите **Вставить из буфера**. Для ручного ввода выберите **Ввести вручную**. Нажмите круглую кнопку питания. При первом подключении подтвердите системный запрос VPN и дождитесь статуса **Подключен**.
 
 На телефоне можно выбрать сервер, проверить его задержку и обновить подписку прямо на главном экране. Чтобы посмотреть сведения о подписке, откройте вкладку **Подписка** и нажмите **Информация**.
+
+Если после обновления подписки серверы поменяются местами, список сохранит позицию прокрутки. Уведомления приложения появляются в одном и том же месте на всех вкладках.
 
 ## Телевизор
 
