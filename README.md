@@ -33,6 +33,8 @@ On your phone, you can choose a server, check its latency, and refresh your subs
 
 If a subscription update reorders the servers, the list keeps your scroll position. In-app notifications appear in the same place on every tab.
 
+On a tablet, the VPN button sits above the server list in both portrait and landscape. Scroll the list to find your server.
+
 ## TV
 
 To transfer your subscription, have a phone ready with your subscription already added to ChaMi VPN. Connect the phone and TV to the same router. Either device can use Wi-Fi or a wired connection to that router.
@@ -86,6 +88,8 @@ To transfer your subscription, have a phone ready with your subscription already
 На телефоне можно выбрать сервер, проверить его задержку и обновить подписку прямо на главном экране. Пока подписка обновляется, значок обновления вращается. Чтобы посмотреть сведения о подписке, откройте вкладку **Подписка** и нажмите **Информация**.
 
 Если после обновления подписки серверы поменяются местами, список сохранит позицию прокрутки. Уведомления приложения появляются в одном и том же месте на всех вкладках.
+
+На планшете кнопка VPN расположена над списком серверов и в книжной, и в альбомной ориентации. Прокрутите список, чтобы найти нужный сервер.
 
 ## Телевизор
 
