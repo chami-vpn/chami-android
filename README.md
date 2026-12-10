@@ -29,7 +29,7 @@ You need a subscription link to connect. If you don't have a subscription yet, v
 2. Open the downloaded APK and tap **Install**. You can find it in **Downloads**. If Android asks for permission, open **Settings** from that prompt, allow installs from the browser or file manager you used to open the APK, then return to the installer.
 3. Copy your subscription link, open **ChaMi VPN**, and tap **Paste from clipboard**. To type the link, choose **Enter manually**. Tap the round power button. The first time you connect, approve the Android VPN request and wait for **Connected**.
 
-On your phone, you can choose a server, check its latency, and refresh your subscription from the home screen. The refresh icon spins while your subscription is updating. To view subscription details, open the **Subscription** tab and tap **Information**.
+On your phone or tablet, you can choose a server, check its latency, and refresh your subscription from the home screen. The refresh icon spins while your subscription is updating. To view subscription details, open the **Subscription** tab and tap **Information**. If your provider has posted an announcement, it appears on the subscription card.
 
 If a subscription update reorders the servers, the list keeps your scroll position. In-app notifications appear in the same place on every tab.
 
@@ -53,6 +53,8 @@ To transfer your subscription, have a phone ready with your subscription already
 2. On your phone, open ChaMi VPN and go to **Subscription → Share subscription → Send to TV**.
 3. Point your phone's camera at the QR code. Allow camera access if prompted. If ChaMi VPN asks you to turn off another VPN on your phone, turn it off and scan again. Tap **Send** and wait for the ChaMi VPN home screen to appear on your TV.
 4. On your TV, highlight the round power button and press **OK** on the remote. The first time you connect, approve the Android VPN request and wait for **Connected**.
+
+Use the arrow buttons on your remote to move between options in **Ping settings**. When searching for apps, you can use the built-in on-screen keyboard if the system keyboard does not fit.
 
 ---
 
@@ -85,7 +87,7 @@ To transfer your subscription, have a phone ready with your subscription already
 2. Откройте скачанный APK и нажмите **Установить**. Файл можно найти в папке **Загрузки**. Если Android попросит разрешение, откройте **Настройки** из этого сообщения, разрешите установку для браузера или файлового менеджера, из которого открыли APK, и вернитесь к установке.
 3. Откройте **ChaMi VPN**, скопируйте ссылку на подписку и нажмите **Вставить из буфера**. Для ручного ввода выберите **Ввести вручную**. Нажмите круглую кнопку питания. При первом подключении подтвердите системный запрос VPN и дождитесь статуса **Подключен**.
 
-На телефоне можно выбрать сервер, проверить его задержку и обновить подписку прямо на главном экране. Пока подписка обновляется, значок обновления вращается. Чтобы посмотреть сведения о подписке, откройте вкладку **Подписка** и нажмите **Информация**.
+На телефоне и планшете можно выбрать сервер, проверить его задержку и обновить подписку прямо на главном экране. Пока подписка обновляется, значок обновления вращается. Чтобы посмотреть сведения о подписке, откройте вкладку **Подписка** и нажмите **Информация**. Если провайдер опубликовал объявление, оно появится в карточке подписки.
 
 Если после обновления подписки серверы поменяются местами, список сохранит позицию прокрутки. Уведомления приложения появляются в одном и том же месте на всех вкладках.
 
@@ -112,6 +114,8 @@ To transfer your subscription, have a phone ready with your subscription already
 
 3. Наведите камеру телефона на QR-код. Если приложение запросит доступ к камере, разрешите его. Если ChaMi VPN попросит отключить сторонний VPN на телефоне, отключите его и отсканируйте код снова. Нажмите **Отправить** и дождитесь, пока на ТВ откроется главный экран ChaMi VPN.
 4. Пультом выберите круглую кнопку питания и нажмите **OK**. При первом подключении подтвердите системный запрос VPN и дождитесь статуса **Подключен**.
+
+В разделе **Настройки пинга** перемещайтесь между параметрами стрелками на пульте. При поиске приложений можно воспользоваться встроенной экранной клавиатурой, если системная не помещается на экране.
 
 ---
 
