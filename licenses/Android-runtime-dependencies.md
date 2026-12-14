@@ -1,4 +1,4 @@
-# Зависимости Android 0.5.0
+# Зависимости Android 0.6.5
 
 Артефакты из конфигурации Gradle `releaseRuntimeClasspath`. Оптимизация релизной сборки может исключать часть кода. Сопроводительные тексты из артефактов собраны в [Android-dependency-notices.txt](Android-dependency-notices.txt).
 
@@ -25,23 +25,23 @@
 | `androidx.camera:camera-view:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.collection:collection-jvm:1.6.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.collection:collection-ktx:1.6.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.animation:animation-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.animation:animation-core-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.foundation:foundation-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.foundation:foundation-layout-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.animation:animation-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.animation:animation-core-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.foundation:foundation-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.foundation:foundation-layout-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.compose.material3:material3-android:1.5.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.compose.material3:material3-ripple-android:1.5.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.material:material-ripple-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.runtime:runtime-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.runtime:runtime-annotation-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.runtime:runtime-retain-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.runtime:runtime-saveable-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.ui:ui-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.ui:ui-geometry-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.ui:ui-graphics-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.ui:ui-text-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.ui:ui-unit-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
-| `androidx.compose.ui:ui-util-android:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.material:material-ripple-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.runtime:runtime-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.runtime:runtime-annotation-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.runtime:runtime-retain-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.runtime:runtime-saveable-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.ui:ui-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.ui:ui-geometry-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.ui:ui-graphics-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.ui:ui-text-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.ui:ui-unit-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.compose.ui:ui-util-android:1.13.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.concurrent:concurrent-futures-ktx:1.1.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.concurrent:concurrent-futures:1.1.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.core:core-backported-fixes:1.0.0` | [Apache‑2.0](Apache-2.0.txt) |
@@ -110,7 +110,7 @@
 | `com.squareup.okio:okio-jvm:3.18.1` | [Лицензия проекта](https://github.com/square/okio/blob/master/LICENSE.txt) |
 | `jakarta.inject:jakarta.inject-api:2.0.1` | [Apache‑2.0 и уведомление проекта](Android-dependency-notices.txt) |
 | `javax.inject:javax.inject:1` | [Лицензия проекта](https://github.com/javax-inject/javax-inject) |
-| `org.jetbrains.kotlin:kotlin-stdlib:2.4.21` | [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `org.jetbrains.kotlin:kotlin-stdlib:2.5.0` | [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `org.jetbrains.kotlinx:atomicfu-jvm:0.28.0` | [Лицензия проекта](https://github.com/Kotlin/kotlinx-atomicfu/blob/master/LICENSE.txt) |
 | `org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0` | [Лицензия проекта](https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt) |
 | `org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.11.0` | [Лицензия проекта](https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt) |

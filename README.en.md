@@ -25,7 +25,8 @@ You need a subscription link to connect. If you don't have a subscription yet, v
 
 1. Select **Download APK** at the top of this page.
 2. Open the downloaded APK and tap **Install**. You can find it in **Downloads**. If Android asks for permission, open **Settings** from that prompt, allow installs from the browser or file manager you used to open the APK, then return to the installer.
-3. Copy your subscription link, open **ChaMi VPN**, and tap **Paste from clipboard**. To type the link, choose **Enter manually**. Tap the round power button. The first time you connect, approve the Android VPN request and wait for **Connected**.
+3. Copy your subscription link, open **ChaMi VPN**, and tap **Paste from clipboard**. If you have a QR code, tap **Scan QR code**. To type the link, tap **Enter manually**, enter the link, then tap the arrow.
+4. Tap the round power button. The first time you connect, approve the Android VPN request and wait for **Connected**.
 
 ## TV
 

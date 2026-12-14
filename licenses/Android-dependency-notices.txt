@@ -1,12 +1,12 @@
-Licenses and notices for Android 0.5.0.
+Licenses and notices for Android 0.6.5.
 
 ========================================================================
-Android 0.5.0 APK — META-INF/androidx/annotation/annotation/LICENSE.txt
-Android 0.5.0 APK — META-INF/androidx/collection/collection-ktx/LICENSE.txt
-Android 0.5.0 APK — META-INF/androidx/collection/collection/LICENSE.txt
-Android 0.5.0 APK — META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt
-Android 0.5.0 APK — META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt
-Android 0.5.0 APK — META-INF/androidx/room/room-common/LICENSE.txt
+Android 0.6.5 APK — META-INF/androidx/annotation/annotation/LICENSE.txt
+Android 0.6.5 APK — META-INF/androidx/collection/collection-ktx/LICENSE.txt
+Android 0.6.5 APK — META-INF/androidx/collection/collection/LICENSE.txt
+Android 0.6.5 APK — META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt
+Android 0.6.5 APK — META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt
+Android 0.6.5 APK — META-INF/androidx/room/room-common/LICENSE.txt
 androidx.activity:activity-compose:1.13.0 — META-INF/androidx/activity/activity-compose/LICENSE.txt
 androidx.activity:activity-ktx:1.13.0 — META-INF/androidx/activity/activity-ktx/LICENSE.txt
 androidx.activity:activity:1.13.0 — META-INF/androidx/activity/activity/LICENSE.txt
@@ -22,23 +22,23 @@ androidx.camera:camera-video:1.7.0 — META-INF/androidx/camera/camera-video/LIC
 androidx.camera:camera-view:1.7.0 — META-INF/androidx/camera/camera-view/LICENSE.txt
 androidx.collection:collection-jvm:1.6.0 — META-INF/androidx/collection/collection/LICENSE.txt
 androidx.collection:collection-ktx:1.6.0 — META-INF/androidx/collection/collection-ktx/LICENSE.txt
-androidx.compose.animation:animation-android:1.13.0 — META-INF/androidx/compose/animation/animation/LICENSE.txt
-androidx.compose.animation:animation-core-android:1.13.0 — META-INF/androidx/compose/animation/animation-core/LICENSE.txt
-androidx.compose.foundation:foundation-android:1.13.0 — META-INF/androidx/compose/foundation/foundation/LICENSE.txt
-androidx.compose.foundation:foundation-layout-android:1.13.0 — META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt
+androidx.compose.animation:animation-android:1.13.1 — META-INF/androidx/compose/animation/animation/LICENSE.txt
+androidx.compose.animation:animation-core-android:1.13.1 — META-INF/androidx/compose/animation/animation-core/LICENSE.txt
+androidx.compose.foundation:foundation-android:1.13.1 — META-INF/androidx/compose/foundation/foundation/LICENSE.txt
+androidx.compose.foundation:foundation-layout-android:1.13.1 — META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt
 androidx.compose.material3:material3-android:1.5.0 — META-INF/androidx/compose/material3/material3/LICENSE.txt
 androidx.compose.material3:material3-ripple-android:1.5.0 — META-INF/androidx/compose/material3/material3-ripple/LICENSE.txt
-androidx.compose.material:material-ripple-android:1.13.0 — META-INF/androidx/compose/material/material-ripple/LICENSE.txt
-androidx.compose.runtime:runtime-android:1.13.0 — META-INF/androidx/compose/runtime/runtime/LICENSE.txt
-androidx.compose.runtime:runtime-annotation-android:1.13.0 — META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt
-androidx.compose.runtime:runtime-retain-android:1.13.0 — META-INF/androidx/compose/runtime/runtime-retain/LICENSE.txt
-androidx.compose.runtime:runtime-saveable-android:1.13.0 — META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt
-androidx.compose.ui:ui-android:1.13.0 — META-INF/androidx/compose/ui/ui/LICENSE.txt
-androidx.compose.ui:ui-geometry-android:1.13.0 — META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt
-androidx.compose.ui:ui-graphics-android:1.13.0 — META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt
-androidx.compose.ui:ui-text-android:1.13.0 — META-INF/androidx/compose/ui/ui-text/LICENSE.txt
-androidx.compose.ui:ui-unit-android:1.13.0 — META-INF/androidx/compose/ui/ui-unit/LICENSE.txt
-androidx.compose.ui:ui-util-android:1.13.0 — META-INF/androidx/compose/ui/ui-util/LICENSE.txt
+androidx.compose.material:material-ripple-android:1.13.1 — META-INF/androidx/compose/material/material-ripple/LICENSE.txt
+androidx.compose.runtime:runtime-android:1.13.1 — META-INF/androidx/compose/runtime/runtime/LICENSE.txt
+androidx.compose.runtime:runtime-annotation-android:1.13.1 — META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt
+androidx.compose.runtime:runtime-retain-android:1.13.1 — META-INF/androidx/compose/runtime/runtime-retain/LICENSE.txt
+androidx.compose.runtime:runtime-saveable-android:1.13.1 — META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt
+androidx.compose.ui:ui-android:1.13.1 — META-INF/androidx/compose/ui/ui/LICENSE.txt
+androidx.compose.ui:ui-geometry-android:1.13.1 — META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt
+androidx.compose.ui:ui-graphics-android:1.13.1 — META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt
+androidx.compose.ui:ui-text-android:1.13.1 — META-INF/androidx/compose/ui/ui-text/LICENSE.txt
+androidx.compose.ui:ui-unit-android:1.13.1 — META-INF/androidx/compose/ui/ui-unit/LICENSE.txt
+androidx.compose.ui:ui-util-android:1.13.1 — META-INF/androidx/compose/ui/ui-util/LICENSE.txt
 androidx.core:core-backported-fixes:1.0.0 — META-INF/androidx/core/core-backported-fixes/LICENSE.txt
 androidx.core:core-ktx:1.19.1 — META-INF/androidx/core/core-ktx/LICENSE.txt
 androidx.core:core-viewtree:1.0.0 — META-INF/androidx/core/core-viewtree/LICENSE.txt
@@ -466,7 +466,7 @@ jakarta.inject:jakarta.inject-api:2.0.1 — META-INF/LICENSE.txt
    limitations under the License.
 
 ========================================================================
-Android 0.5.0 APK — META-INF/NOTICE.md
+Android 0.6.5 APK — META-INF/NOTICE.md
 jakarta.inject:jakarta.inject-api:2.0.1 — META-INF/NOTICE.md
 ========================================================================
 # Notices for Eclipse Jakarta Dependency Injection

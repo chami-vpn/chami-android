@@ -1,6 +1,6 @@
 # Go-обвязка ядра ChaMi VPN для Android 0.5.0
 
-В APK **0.5.0** библиотека `libgojni.so` совпадает с библиотекой выпуска 0.4.0 и собрана из [исходников Go-обвязки выпуска 0.2.6](../0.2.6/android/native/). В файлах [go.mod](../0.2.6/android/native/go.mod) и [go.sum](../0.2.6/android/native/go.sum) зафиксированы зависимости, включая [Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6). [Лицензии и уведомления для 0.5.0](../../THIRD_PARTY_NOTICES.md)
+В APK **0.5.0** библиотека `libgojni.so` совпадает с библиотекой выпуска 0.4.0 и собрана из [исходников Go-обвязки выпуска 0.2.6](../0.2.6/android/native/). В файлах [go.mod](../0.2.6/android/native/go.mod) и [go.sum](../0.2.6/android/native/go.sum) зафиксированы зависимости, включая [Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6). [Лицензии и уведомления для 0.5.0](https://github.com/chami-vpn/chami-android/blob/fe2f8157e5be75e70dd8aaa464f9dd0af5ed49f3/THIRD_PARTY_NOTICES.md)
 
 ## Соберите библиотеку
 
