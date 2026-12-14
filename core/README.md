@@ -1,47 +1,32 @@
 # Ядро ChaMi VPN для Android
 
-Для текущего выпуска **0.6.5** доступны [исходники Go-обвязки](./0.6.5/android/native/), [инструкция по пересборке APK](./0.6.5/) и [исходники Xray-core на коммите `ef39934e3a31`](https://github.com/chami-vpn/chami-core/tree/ef39934e3a318d451e0231639c5af915e144bfc4).
+Выберите версию установленного приложения. В каждой папке есть исходники Go-обвязки, скрипты сборки и инструкция по перепаковке APK.
 
-Для выпуска **0.5.0** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.5.0/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.4.0** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.4.0/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.3.9** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.9/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.3.8** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.8/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.3.7** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.7/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.3.6** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.6/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.3.5** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.5/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.3.4** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.4/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.3.3** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.3/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.3.2** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.2/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.3.1** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.1/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.3.0** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.3.0/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.2.6** доступны [исходники Go-обвязки](./0.2.6/android/native/), [инструкция по пересборке APK](./0.2.6/) и [исходники Xray-core на коммите `964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6).
-
-Для выпуска **0.2.3** доступны [исходники Go-обвязки](./0.1.4/android/native/), [инструкция по пересборке APK](./0.2.3/) и [исходники Xray-core на коммите `46dd682efc7f`](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d).
-
-Для выпуска **0.2.2** доступны [исходники Go-обвязки](./0.1.4/android/native/), [инструкция по пересборке APK](./0.2.2/) и [исходники Xray-core на коммите `46dd682efc7f`](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d).
-
-Для выпуска **0.2.1** доступны [исходники Go-обвязки](./0.1.4/android/native/), [инструкция по пересборке APK](./0.2.1/) и [исходники Xray-core на коммите `46dd682efc7f`](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d).
-
-Для выпуска **0.2.0** доступны [исходники Go-обвязки](./0.1.4/android/native/), [инструкция по пересборке APK](./0.2.0/) и [исходники Xray-core на коммите `46dd682efc7f`](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d).
-
-Для выпуска **0.1.4** доступны [исходники и инструкция по пересборке](./0.1.4/) и [исходники Xray-core на том же коммите](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d).
-
-Для выпуска **0.1.2** доступны [исходники Go-обвязки и инструкция по сборке](./0.1.2/) и [исходники Xray-core на коммите `2aebf9b6f682`](https://github.com/chami-vpn/chami-core/tree/2aebf9b6f682626c964222b2b9db1badaaeb85b3).
-
-Для выпуска **0.1.1** доступны [исходники Go-обвязки и инструкция по сборке](./0.1.1/) и [исходники Xray-core на коммите `5a1cd6f76c2e`](https://github.com/chami-vpn/chami-core/tree/5a1cd6f76c2e1174d55111ce3ed1acbe336bf104).
-
-Для выпуска **0.1.0** доступны [исходники Go-обвязки и инструкция по сборке](./0.1.0/) и [исходники Xray-core на коммите `351d3d6e41e3`](https://github.com/chami-vpn/chami-core/tree/351d3d6e41e3995c92bed212ae0c14b2c992e443).
-
-[Лицензии и уведомления о сторонних компонентах](../THIRD_PARTY_NOTICES.md)
+| Выпуск | Статус | Обвязка и сборка | Xray-core | Лицензии |
+| --- | --- | --- | --- | --- |
+| [0.6.5](https://github.com/chami-vpn/chami-android/releases/tag/v0.6.5) | Стабильный | [Исходники](0.6.5/android/native/) · [Инструкция](0.6.5/) | [`ef39934e3a31`](https://github.com/chami-vpn/chami-core/tree/ef39934e3a318d451e0231639c5af915e144bfc4) | [Уведомления](0.6.5/THIRD_PARTY_NOTICES.md) |
+| [0.6.4](https://github.com/chami-vpn/chami-android/releases/tag/v0.6.4) | Стабильный | [Исходники](0.6.4/android/native/) · [Инструкция](0.6.4/) | [`ef39934e3a31`](https://github.com/chami-vpn/chami-core/tree/ef39934e3a318d451e0231639c5af915e144bfc4) | [Уведомления](0.6.4/THIRD_PARTY_NOTICES.md) |
+| [0.6.3](https://github.com/chami-vpn/chami-android/releases/tag/v0.6.3) | Стабильный | [Исходники](0.6.3/android/native/) · [Инструкция](0.6.3/) | [`ef39934e3a31`](https://github.com/chami-vpn/chami-core/tree/ef39934e3a318d451e0231639c5af915e144bfc4) | [Уведомления](0.6.3/THIRD_PARTY_NOTICES.md) |
+| [0.6.2](https://github.com/chami-vpn/chami-android/releases/tag/v0.6.2) | Стабильный | [Исходники](0.6.2/android/native/) · [Инструкция](0.6.2/) | [`da1f97465e0c`](https://github.com/chami-vpn/chami-core/tree/da1f97465e0c817a9f7a851704bf88599fd36be7) | [Уведомления](0.6.2/THIRD_PARTY_NOTICES.md) |
+| [0.6.1](https://github.com/chami-vpn/chami-android/releases/tag/v0.6.1) | Стабильный | [Исходники](0.6.1/android/native/) · [Инструкция](0.6.1/) | [`da1f97465e0c`](https://github.com/chami-vpn/chami-core/tree/da1f97465e0c817a9f7a851704bf88599fd36be7) | [Уведомления](0.6.1/THIRD_PARTY_NOTICES.md) |
+| [0.6.0](https://github.com/chami-vpn/chami-android/releases/tag/v0.6.0) | Стабильный | [Исходники](0.6.0/android/native/) · [Инструкция](0.6.0/) | [`da1f97465e0c`](https://github.com/chami-vpn/chami-core/tree/da1f97465e0c817a9f7a851704bf88599fd36be7) | [Уведомления](0.6.0/THIRD_PARTY_NOTICES.md) |
+| [0.5.3](https://github.com/chami-vpn/chami-android/releases/tag/v0.5.3) | Предварительный | [Исходники](0.5.3/android/native/) · [Инструкция](0.5.3/) | [`e1330f0f366f`](https://github.com/chami-vpn/chami-core/tree/e1330f0f366f03b592465cdb8f82f9f6f2816b72) | [Уведомления](0.5.3/THIRD_PARTY_NOTICES.md) |
+| [0.5.2](https://github.com/chami-vpn/chami-android/releases/tag/v0.5.2) | Предварительный | [Исходники](0.5.2/android/native/) · [Инструкция](0.5.2/) | [`e1330f0f366f`](https://github.com/chami-vpn/chami-core/tree/e1330f0f366f03b592465cdb8f82f9f6f2816b72) | [Уведомления](0.5.2/THIRD_PARTY_NOTICES.md) |
+| [0.5.1](https://github.com/chami-vpn/chami-android/releases/tag/v0.5.1) | Предварительный | [Исходники](0.5.1/android/native/) · [Инструкция](0.5.1/) | [`e1330f0f366f`](https://github.com/chami-vpn/chami-core/tree/e1330f0f366f03b592465cdb8f82f9f6f2816b72) | [Уведомления](0.5.1/THIRD_PARTY_NOTICES.md) |
+| [0.5.0](https://github.com/chami-vpn/chami-android/releases/tag/v0.5.0) | Стабильный | [Исходники](0.5.0/android/native/) · [Инструкция](0.5.0/) | [`964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6) | [Уведомления](0.5.0/THIRD_PARTY_NOTICES.md) |
+| [0.4.3](https://github.com/chami-vpn/chami-android/releases/tag/v0.4.3) | Предварительный | [Исходники](0.4.3/android/native/) · [Инструкция](0.4.3/) | [`964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6) | [Уведомления](0.4.3/THIRD_PARTY_NOTICES.md) |
+| [0.4.2](https://github.com/chami-vpn/chami-android/releases/tag/v0.4.2) | Предварительный | [Исходники](0.4.2/android/native/) · [Инструкция](0.4.2/) | [`964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6) | [Уведомления](0.4.2/THIRD_PARTY_NOTICES.md) |
+| [0.4.1](https://github.com/chami-vpn/chami-android/releases/tag/v0.4.1) | Предварительный | [Исходники](0.4.1/android/native/) · [Инструкция](0.4.1/) | [`964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6) | [Уведомления](0.4.1/THIRD_PARTY_NOTICES.md) |
+| [0.4.0](https://github.com/chami-vpn/chami-android/releases/tag/v0.4.0) | Стабильный | [Исходники](0.4.0/android/native/) · [Инструкция](0.4.0/) | [`964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6) | [Уведомления](0.4.0/THIRD_PARTY_NOTICES.md) |
+| [0.3.3](https://github.com/chami-vpn/chami-android/releases/tag/v0.3.3) | Предварительный | [Исходники](0.3.3/android/native/) · [Инструкция](0.3.3/) | [`964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6) | [Уведомления](0.3.3/THIRD_PARTY_NOTICES.md) |
+| [0.3.2](https://github.com/chami-vpn/chami-android/releases/tag/v0.3.2) | Предварительный | [Исходники](0.3.2/android/native/) · [Инструкция](0.3.2/) | [`964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6) | [Уведомления](0.3.2/THIRD_PARTY_NOTICES.md) |
+| [0.3.1](https://github.com/chami-vpn/chami-android/releases/tag/v0.3.1) | Предварительный | [Исходники](0.3.1/android/native/) · [Инструкция](0.3.1/) | [`964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6) | [Уведомления](0.3.1/THIRD_PARTY_NOTICES.md) |
+| [0.3.0](https://github.com/chami-vpn/chami-android/releases/tag/v0.3.0) | Стабильный | [Исходники](0.3.0/android/native/) · [Инструкция](0.3.0/) | [`964e5f5b457e`](https://github.com/chami-vpn/chami-core/tree/964e5f5b457e4e2f36b470a7f753cec6acd706a6) | [Уведомления](0.3.0/THIRD_PARTY_NOTICES.md) |
+| [0.2.3](https://github.com/chami-vpn/chami-android/releases/tag/v0.2.3) | Предварительный | [Исходники](0.2.3/android/native/) · [Инструкция](0.2.3/) | [`46dd682efc7f`](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d) | [Уведомления](0.2.3/THIRD_PARTY_NOTICES.md) |
+| [0.2.2](https://github.com/chami-vpn/chami-android/releases/tag/v0.2.2) | Предварительный | [Исходники](0.2.2/android/native/) · [Инструкция](0.2.2/) | [`46dd682efc7f`](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d) | [Уведомления](0.2.2/THIRD_PARTY_NOTICES.md) |
+| [0.2.1](https://github.com/chami-vpn/chami-android/releases/tag/v0.2.1) | Предварительный | [Исходники](0.2.1/android/native/) · [Инструкция](0.2.1/) | [`46dd682efc7f`](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d) | [Уведомления](0.2.1/THIRD_PARTY_NOTICES.md) |
+| [0.2.0](https://github.com/chami-vpn/chami-android/releases/tag/v0.2.0) | Стабильный | [Исходники](0.2.0/android/native/) · [Инструкция](0.2.0/) | [`46dd682efc7f`](https://github.com/chami-vpn/chami-core/tree/46dd682efc7f855f37919d6af941d96c6048c78d) | [Уведомления](0.2.0/THIRD_PARTY_NOTICES.md) |
+| [0.1.3](https://github.com/chami-vpn/chami-android/releases/tag/v0.1.3) | Предварительный | [Исходники](0.1.3/android/native/) · [Инструкция](0.1.3/) | [`2aebf9b6f682`](https://github.com/chami-vpn/chami-core/tree/2aebf9b6f682626c964222b2b9db1badaaeb85b3) | [Уведомления](0.1.3/THIRD_PARTY_NOTICES.md) |
+| [0.1.2](https://github.com/chami-vpn/chami-android/releases/tag/v0.1.2) | Предварительный | [Исходники](0.1.2/android/native/) · [Инструкция](0.1.2/) | [`2aebf9b6f682`](https://github.com/chami-vpn/chami-core/tree/2aebf9b6f682626c964222b2b9db1badaaeb85b3) | [Уведомления](0.1.2/THIRD_PARTY_NOTICES.md) |
+| [0.1.1](https://github.com/chami-vpn/chami-android/releases/tag/v0.1.1) | Предварительный | [Исходники](0.1.1/android/native/) · [Инструкция](0.1.1/) | [`5a1cd6f76c2e`](https://github.com/chami-vpn/chami-core/tree/5a1cd6f76c2e1174d55111ce3ed1acbe336bf104) | [Уведомления](0.1.1/THIRD_PARTY_NOTICES.md) |
+| [0.1.0](https://github.com/chami-vpn/chami-android/releases/tag/v0.1.0) | Стабильный | [Исходники](0.1.0/android/native/) · [Инструкция](0.1.0/) | [`351d3d6e41e3`](https://github.com/chami-vpn/chami-core/tree/351d3d6e41e3995c92bed212ae0c14b2c992e443) | [Уведомления](0.1.0/THIRD_PARTY_NOTICES.md) |
