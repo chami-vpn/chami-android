@@ -1,12 +1,12 @@
-# Go-обвязка ядра ChaMi VPN для Android 0.6.4
+# Go-обвязка ядра ChaMi VPN для Android 0.7.1
 
-Эта папка содержит исходники Go-обвязки, из которой собрана `libgojni.so` для Android **0.6.4**, и скрипты для сборки библиотеки и повторной упаковки APK.
+Эта папка содержит исходники Go-обвязки, из которой собрана `libgojni.so` для Android **0.7.1**, и скрипты для сборки библиотеки и повторной упаковки APK.
 
-Обвязка основана на [AndroidLibXrayLite, коммит `2ffe5f794a32b`](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959). ChaMi VPN изменил набор доступных Android-методов, запуск и остановку ядра и обработку файлов геоданных. [LGPL‑3.0](android/native/LICENSE) · [GPL‑3.0](../../licenses/GPL-3.0.txt) · [Уведомления о сторонних компонентах для 0.6.4](THIRD_PARTY_NOTICES.md)
+Обвязка основана на [AndroidLibXrayLite, коммит `2ffe5f794a32b`](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959). ChaMi VPN изменил набор доступных Android-методов, запуск и остановку ядра и обработку файлов геоданных. [LGPL‑3.0](android/native/LICENSE) · [GPL‑3.0](../../licenses/GPL-3.0.txt) · [Уведомления о сторонних компонентах для 0.7.1](THIRD_PARTY_NOTICES.md)
 
 Версии Xray, Go и инструментов привязки зафиксированы в [go.mod](android/native/go.mod) и [go.sum](android/native/go.sum). Исходники ядра доступны в форке ChaMi на коммите [`ef39934e3a31`](https://github.com/chami-vpn/chami-core/tree/ef39934e3a318d451e0231639c5af915e144bfc4).
 
-[Релиз 0.6.4](https://github.com/chami-vpn/chami-android/releases/tag/v0.6.4) · [Скрипты сборки](tools/) · [Уведомления Go](Go-dependency-notices.txt)
+[Релиз 0.7.1](https://github.com/chami-vpn/chami-android/releases/tag/v0.7.1) · [Скрипты сборки](tools/) · [Уведомления Go](Go-dependency-notices.txt)
 
 ## Соберите библиотеку
 
@@ -16,7 +16,7 @@
 
 ```sh
 git clone https://github.com/chami-vpn/chami-android.git
-cd chami-android/core/0.6.4
+cd chami-android/core/0.7.1
 ```
 
 Внесите нужные изменения в `android/native/`. Сохраните сигнатуры экспортируемых вызовов Go, чтобы новая библиотека подошла к существующему коду в APK. Затем запустите скрипт.
@@ -29,10 +29,10 @@ python3 tools/build-android-core.py build
 
 ## Перепакуйте APK и подпишите своим ключом
 
-Скачайте [исходный APK Android 0.6.4](https://github.com/chami-vpn/chami-android/releases/download/v0.6.4/ChaMi-Android.apk) и поместите его в текущую папку. Его SHA‑256 указан ниже.
+Скачайте [исходный APK Android 0.7.1](https://github.com/chami-vpn/chami-android/releases/download/v0.7.1/ChaMi-Android.apk) и поместите его в текущую папку. Его SHA‑256 указан ниже.
 
 ```text
-7b40840666d3586d6a09c7d6a95def5cc3d51d635bc66d1f67ca0b42c7489964
+37daf52b8f6924172ad9b0e2280cad457b84c8b88c9725f5d95ca5d9d3acd7e3
 ```
 
 Скрипт создаёт отдельный APK, заменяет в нём `libgojni.so` для архитектур исходного APK и удаляет старую подпись. Готовые DEX-файлы, ресурсы и базы маршрутизации берутся из исходного APK.
