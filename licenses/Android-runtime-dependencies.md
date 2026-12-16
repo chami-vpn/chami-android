@@ -1,4 +1,4 @@
-# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3)
+# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0)
 
 Список включает артефакты Gradle из `releaseRuntimeClasspath` и библиотеку `desugar_jdk_libs` из `coreLibraryDesugaring`. Оптимизация релизной сборки может исключать часть кода. Сопроводительные тексты из артефактов собраны в [Android-dependency-notices.txt](Android-dependency-notices.txt).
 
@@ -119,3 +119,4 @@
 | `org.jetbrains:annotations:23.0.0` | [Лицензия проекта](https://github.com/JetBrains/java-annotations/blob/master/LICENSE.txt) |
 | `org.jspecify:jspecify:1.0.1` | [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `com.android.tools:desugar_jdk_libs:2.1.5` | [GPL‑2.0 с Classpath Exception](https://github.com/google/desugar_jdk_libs/blob/master/LICENSE) для библиотечного кода. |
+| `com.android.tools:desugar_jdk_libs_configuration:2.1.5` | [Лицензия из артефакта R8](Android-dependency-notices.txt) |
