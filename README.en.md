@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/chami-vpn/chami-android/releases/tag/v1.0.0">v1.0.0</a> · Android 8.0+
+  <a href="https://github.com/chami-vpn/chami-android/releases/latest">Latest release</a> · Android 8.0+
 </p>
 
 <p align="center"><a href="README.md">Русский</a></p>
