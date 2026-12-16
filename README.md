@@ -1,110 +1,51 @@
 <p align="center">
-  <img src="assets/chami-logo.png" width="104" alt="Логотип ChaMi VPN">
+  <img src="assets/chami-android.jpg" width="100%" alt="ChaMi VPN">
 </p>
 
-<h1 align="center">ChaMi VPN</h1>
-
-<details>
-<summary><strong>English</strong></summary>
+<p align="center">Для телефонов, планшетов и телевизоров с Android 8.0 и новее</p>
 
 <p align="center">
-  <br>
   <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
-    <img src="https://img.shields.io/badge/Download%20APK-125C46?style=for-the-badge&amp;logo=android&amp;logoColor=white" width="200" alt="Download APK">
+    <img src="assets/download-ru.png" width="222" alt="Скачать APK">
   </a>
 </p>
 
-<p align="center">ChaMi VPN for phones, tablets, and TVs running Android 8.0 or later. <a href="https://github.com/chami-vpn/chami-android/releases/latest">What’s new</a></p>
-
 <p align="center">
-  <strong>Phone and tablet</strong> · <a href="#phone-and-tablet">Instructions</a><br>
-  <strong>TV</strong> · <a href="#tv">Instructions</a>
+  <a href="#android-tv">На ТВ</a> ·
+  <a href="https://github.com/chami-vpn/chami-android/releases/latest">Что нового</a> ·
+  <a href="https://t.me/Chama_VPN_support_bot">Поддержка</a> ·
+  <a href="README.en.md">English</a>
 </p>
-
-You need a subscription link to connect. If you don't have a subscription yet, visit the [ChaMi VPN website](https://chama.cc).
-
-## Phone and tablet
-
-1. Select **Download APK** at the top of this section.
-2. Open the downloaded APK and tap **Install**. You can find it in **Downloads**. If Android asks for permission, open **Settings** from that prompt, allow installs from the browser or file manager you used to open the APK, then return to the installer.
-3. Copy your subscription link, open **ChaMi VPN**, and tap **Paste from clipboard**. If you have a QR code, tap **Scan QR code**. To type the link, tap **Enter manually**, enter the link, then tap the arrow.
-4. Tap the round power button. The first time you connect, approve the Android VPN request and wait for **Connected**.
-
-## TV
-
-To transfer your subscription, have a phone ready with your subscription already added to ChaMi VPN. Connect the phone and TV to the same router. Either device can use Wi-Fi or a wired connection to that router.
-
-### Install with Downloader
-
-**Enter code `8030506` in Downloader.** If the code doesn't work, enter [chama.cc/tv](https://chama.cc/tv) in the same field.
-
-1. Find **Downloader by AFTVnews** in Google Play on your TV or use search in the **Apps** tab. Install and open Downloader. [Downloader on Google Play](https://play.google.com/store/apps/details?id=com.esaba.downloader)
-2. Enter the code in the address field and select **Go**. Once **ChaMi-Android.apk** finishes downloading, select **Install**.
-3. If the TV asks for permission, open **Settings** from that prompt, allow installs from **Downloader**, then return to the installer. If the installer closed, open the APK from **Files** in Downloader.
-
-### Transfer your subscription with a QR code
-
-1. Open **ChaMi VPN** on your TV. If prompted, allow access to the local network and leave the subscription QR code on screen.
-2. On your phone, open ChaMi VPN and go to **Subscription → Share subscription → Send to TV**.
-3. Point your phone's camera at the QR code. Allow camera access if prompted. If ChaMi VPN asks you to turn off another VPN on your phone, turn it off and scan again. Tap **Send** and wait for the ChaMi VPN home screen to appear on your TV.
-4. On your TV, highlight the round power button and press **OK** on the remote. The first time you connect, approve the Android VPN request and wait for **Connected**.
-
----
-
-[Website](https://chama.cc) · [Support](https://t.me/Chama_VPN_support_bot) · [All releases](https://github.com/chami-vpn/chami-android/releases) · [Licenses and core source (Russian)](THIRD_PARTY_NOTICES.md)
-
-</details>
-
-<details open>
-<summary><strong>Русский</strong></summary>
-
-<p align="center">
-  <br>
-  <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
-    <img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20APK-125C46?style=for-the-badge&amp;logo=android&amp;logoColor=white" width="200" alt="Скачать APK">
-  </a>
-</p>
-
-<p align="center">ChaMi VPN для телефонов, планшетов и телевизоров с Android 8.0 и новее. <a href="https://github.com/chami-vpn/chami-android/releases/latest">Что нового</a></p>
-
-<p align="center">
-  <strong>Телефон и планшет</strong> · <a href="#телефон-и-планшет">Инструкция</a><br>
-  <strong>Телевизор</strong> · <a href="#телевизор">Инструкция</a>
-</p>
-
-Для подключения нужна ссылка на подписку. Если подписки ещё нет, начните с [сайта ChaMi VPN](https://chama.cc).
 
 ## Телефон и планшет
 
-1. Нажмите **Скачать APK** вверху раздела.
-2. Откройте скачанный APK и нажмите **Установить**. Файл можно найти в папке **Загрузки**. Если Android попросит разрешение, откройте **Настройки** из этого сообщения, разрешите установку для браузера или файлового менеджера, из которого открыли APK, и вернитесь к установке.
-3. Скопируйте ссылку на подписку, откройте **ChaMi VPN** и нажмите **Вставить из буфера**. Если у вас есть QR-код, выберите **Сканировать QR-код**. Для ручного ввода нажмите **Ввести вручную**, введите ссылку и нажмите на стрелку.
-4. Нажмите круглую кнопку питания. При первом подключении подтвердите системный запрос VPN и дождитесь статуса **Подключен**.
+1. Скачайте APK, откройте его в **Загрузках** и нажмите **Установить**. Если появится запрос, откройте **Настройки**, разрешите установку из этого источника и вернитесь к установке.
+2. Скопируйте ссылку на подписку, откройте **ChaMi VPN** и нажмите **Вставить из буфера**. Если у вас QR-код, выберите **Сканировать QR-код**. Для ручного ввода нажмите **Ввести вручную**, введите ссылку и нажмите на стрелку.
+3. Нажмите круглую кнопку питания. При первом подключении подтвердите системный запрос VPN. Дождитесь статуса **Подключен**.
 
-## Телевизор
+Нет подписки? [Попробовать бесплатно](https://chama.cc)
 
-Для переноса подписки подготовьте телефон с уже добавленной подпиской ChaMi VPN. Подключите телефон и телевизор к одному роутеру. Подойдут Wi‑Fi и проводное подключение к этому роутеру.
+## Android TV
 
-### Установите через Downloader
+### Установка через Downloader
 
-**Введите код `8030506` в Downloader.** Если код не открывается, введите в то же поле [chama.cc/tv](https://chama.cc/tv).
+1. На телевизоре установите [Downloader by AFTVnews](https://play.google.com/store/apps/details?id=com.esaba.downloader) из Google Play и откройте его.
+2. Введите в адресную строку код `8030506` или адрес [chama.cc/tv](https://chama.cc/tv) и нажмите **Go**.
+3. После загрузки **ChaMi-Android.apk** нажмите **Install** или **Установить**. При необходимости разрешите установку из Downloader. Если окно закрылось, откройте APK в разделе **Files**.
 
-1. Найдите **Downloader by AFTVnews** в Google Play на телевизоре или через поиск во вкладке **Приложения**. Установите и откройте Downloader. [Downloader в Google Play](https://play.google.com/store/apps/details?id=com.esaba.downloader)
-2. Введите код в поле для адреса и нажмите **Go**. Когда загрузится **ChaMi-Android.apk**, нажмите **Install** или **Установить**.
-3. Если телевизор попросит разрешение, откройте **Настройки** из этого сообщения, разрешите установку для **Downloader** и вернитесь к установке. Если окно закрылось, откройте APK в разделе **Files** в Downloader.
+### Перенос подписки с телефона
 
-### Перенесите подписку по QR-коду
+Сначала [добавьте подписку на телефоне](#телефон-и-планшет). Подключите телефон и телевизор к одной локальной сети. Подойдут Wi-Fi и проводное подключение.
 
-1. Откройте **ChaMi VPN** на телевизоре. Если появится запрос, разрешите доступ к локальной сети и оставьте на экране QR-код из раздела **Добавьте подписку**.
-2. Откройте ChaMi VPN на телефоне и перейдите к отправке подписки.
-
-   **Подписка → Поделиться подпиской → Отправить на TV**
-
-3. Наведите камеру телефона на QR-код. Если приложение запросит доступ к камере, разрешите его. Если ChaMi VPN попросит отключить сторонний VPN на телефоне, отключите его и отсканируйте код снова. Нажмите **Отправить** и дождитесь, пока на ТВ откроется главный экран ChaMi VPN.
-4. Пультом выберите круглую кнопку питания и нажмите **OK**. При первом подключении подтвердите системный запрос VPN и дождитесь статуса **Подключен**.
+1. Откройте **ChaMi VPN** на телевизоре. Если появится запрос, разрешите доступ к локальной сети. Оставьте QR-код на экране.
+2. На телефоне в ChaMi VPN выберите **Подписка → Поделиться подпиской → Отправить на TV**. Если приложение попросит отключить сторонний VPN, отключите его и повторите этот шаг.
+3. Если телефон запросит доступ к локальной сети и камере, разрешите его. Отсканируйте QR-код с экрана телевизора, нажмите **Отправить** и дождитесь главного экрана ChaMi VPN на ТВ.
+4. На телевизоре выберите круглую кнопку питания и нажмите **OK** на пульте. При первом подключении подтвердите запрос VPN.
 
 ---
 
-[Сайт](https://chama.cc) · [Поддержка](https://t.me/Chama_VPN_support_bot) · [Все релизы](https://github.com/chami-vpn/chami-android/releases) · [Лицензии и исходники ядра](THIRD_PARTY_NOTICES.md)
-
-</details>
+<p align="center">
+  <a href="https://chama.cc">Сайт</a> ·
+  <a href="https://github.com/chami-vpn/chami-android/releases">Все релизы</a> ·
+  <a href="THIRD_PARTY_NOTICES.md">Лицензии и исходники ядра</a>
+</p>
