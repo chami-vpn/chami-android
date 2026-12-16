@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/chami-android.jpg" width="100%" alt="ChaMi VPN">
+  <img src="assets/chami-android.svg" width="100%" alt="ChaMi VPN">
 </p>
 
 <p align="center">For phones, tablets and TVs with Android 8.0+</p>
 
 <p align="center">
   <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
-    <img src="assets/download-en.png" width="222" alt="Download APK">
+    <img src="assets/download-en.svg" width="208" alt="Download APK">
   </a>
 </p>
 
