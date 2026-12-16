@@ -2,7 +2,7 @@
   <img src="assets/chami-android.jpg" width="100%" alt="ChaMi VPN">
 </p>
 
-<p align="center">For phones, tablets and TVs running Android 8.0 or later</p>
+<p align="center">For phones, tablets and TVs with Android 8.0+</p>
 
 <p align="center">
   <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
@@ -12,7 +12,6 @@
 
 <p align="center">
   <a href="#android-tv">TV setup</a> ·
-  <a href="https://github.com/chami-vpn/chami-android/releases/latest">What’s new</a> ·
   <a href="https://t.me/Chama_VPN_support_bot">Support</a> ·
   <a href="README.md">Русский</a>
 </p>
@@ -45,7 +44,7 @@ First, [add your subscription on your phone](#phone-and-tablet). Connect your ph
 ---
 
 <p align="center">
-  <a href="https://chama.cc">Website</a> ·
-  <a href="https://github.com/chami-vpn/chami-android/releases">All releases</a> ·
-  <a href="THIRD_PARTY_NOTICES.md">Licenses and core source (Russian)</a>
+  <a href="https://github.com/chami-vpn/chami-android/releases/latest">What’s new</a> ·
+  <a href="https://github.com/chami-vpn/chami-android/releases">All releases</a><br>
+  <a href="THIRD_PARTY_NOTICES.md">Licenses and core source (RU)</a>
 </p>

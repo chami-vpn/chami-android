@@ -2,7 +2,7 @@
   <img src="assets/chami-android.jpg" width="100%" alt="ChaMi VPN">
 </p>
 
-<p align="center">Для телефонов, планшетов и телевизоров с Android 8.0 и новее</p>
+<p align="center">Для телефонов, планшетов и ТВ с Android 8.0+</p>
 
 <p align="center">
   <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
@@ -12,7 +12,6 @@
 
 <p align="center">
   <a href="#android-tv">На ТВ</a> ·
-  <a href="https://github.com/chami-vpn/chami-android/releases/latest">Что нового</a> ·
   <a href="https://t.me/Chama_VPN_support_bot">Поддержка</a> ·
   <a href="README.en.md">English</a>
 </p>
@@ -45,7 +44,7 @@
 ---
 
 <p align="center">
-  <a href="https://chama.cc">Сайт</a> ·
-  <a href="https://github.com/chami-vpn/chami-android/releases">Все релизы</a> ·
+  <a href="https://github.com/chami-vpn/chami-android/releases/latest">Что нового</a> ·
+  <a href="https://github.com/chami-vpn/chami-android/releases">Все релизы</a><br>
   <a href="THIRD_PARTY_NOTICES.md">Лицензии и исходники ядра</a>
 </p>

@@ -1,4 +1,4 @@
-Licenses and notices for Android (0.7.0, 0.7.1, 0.7.2, 0.7.3).
+Licenses and notices for Android (0.7.0–0.7.3, 0.8.0–0.8.3).
 
 ========================================================================
 Android APK — META-INF/androidx/annotation/annotation/LICENSE.txt
