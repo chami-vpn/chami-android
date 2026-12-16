@@ -2,7 +2,7 @@
   <img src="assets/chami-android.svg" width="100%" alt="ChaMi VPN">
 </p>
 
-<p align="center">VPN-клиент для Android и Android TV с поддержкой современных протоколов и гибкой маршрутизацией трафика.</p>
+<p align="center">VPN-клиент для Android и Android TV<br>с поддержкой современных протоколов и гибкой маршрутизацией трафика.</p>
 
 <p align="center">
   <a href="https://github.com/chami-vpn/chami-android/releases/latest/download/ChaMi-Android.apk">
