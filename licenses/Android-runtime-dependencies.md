@@ -1,4 +1,4 @@
-# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0)
+# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1)
 
 Список включает артефакты Gradle из `releaseRuntimeClasspath` и библиотеку `desugar_jdk_libs` из `coreLibraryDesugaring`. Оптимизация релизной сборки может исключать часть кода. Сопроводительные тексты из артефактов собраны в [Android-dependency-notices.txt](Android-dependency-notices.txt).
 
