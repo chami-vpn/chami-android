@@ -1,4 +1,4 @@
-Licenses and notices for Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1).
+Licenses and notices for Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1, 1.1.1).
 
 ========================================================================
 Android APK — META-INF/androidx/annotation/annotation/LICENSE.txt
@@ -41,8 +41,10 @@ androidx.compose.ui:ui-unit-android:1.13.1 — META-INF/androidx/compose/ui/ui-u
 androidx.compose.ui:ui-util-android:1.13.1 — META-INF/androidx/compose/ui/ui-util/LICENSE.txt
 androidx.core:core-backported-fixes:1.0.0 — META-INF/androidx/core/core-backported-fixes/LICENSE.txt
 androidx.core:core-ktx:1.19.1 — META-INF/androidx/core/core-ktx/LICENSE.txt
+androidx.core:core-ktx:1.20.0 — META-INF/androidx/core/core-ktx/LICENSE.txt
 androidx.core:core-viewtree:1.0.0 — META-INF/androidx/core/core-viewtree/LICENSE.txt
 androidx.core:core:1.19.1 — META-INF/androidx/core/core/LICENSE.txt
+androidx.core:core:1.20.0 — META-INF/androidx/core/core/LICENSE.txt
 androidx.emoji2:emoji2:1.7.0 — META-INF/androidx/emoji2/emoji2/LICENSE.txt
 androidx.exifinterface:exifinterface:1.4.2 — META-INF/androidx/exifinterface/exifinterface/LICENSE.txt
 androidx.graphics:graphics-path:1.1.0 — META-INF/androidx/graphics/graphics-path/LICENSE.txt

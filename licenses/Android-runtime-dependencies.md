@@ -1,4 +1,6 @@
-# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1)
+# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1, 1.1.1)
+
+В версии 1.1.1 используются AndroidX Core и Core KTX 1.20.0. Для прежних выпусков сохранены сведения о 1.19.1.
 
 Список включает артефакты Gradle из `releaseRuntimeClasspath` и библиотеку `desugar_jdk_libs` из `coreLibraryDesugaring`. Оптимизация релизной сборки может исключать часть кода. Сопроводительные тексты из артефактов собраны в [Android-dependency-notices.txt](Android-dependency-notices.txt).
 
@@ -46,8 +48,10 @@
 | `androidx.concurrent:concurrent-futures:1.1.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.core:core-backported-fixes:1.0.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.core:core-ktx:1.19.1` | [Apache‑2.0](Apache-2.0.txt) |
+| `androidx.core:core-ktx:1.20.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.core:core-viewtree:1.0.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.core:core:1.19.1` | [Apache‑2.0](Apache-2.0.txt) |
+| `androidx.core:core:1.20.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.cursoradapter:cursoradapter:1.0.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.customview:customview-poolingcontainer:1.0.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.customview:customview:1.0.0` | [Apache‑2.0](Apache-2.0.txt) |
