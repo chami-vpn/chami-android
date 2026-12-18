@@ -4,6 +4,7 @@
 
 | Выпуск | Статус | Обвязка и сборка | Xray-core | Лицензии |
 | --- | --- | --- | --- | --- |
+| [1.2.1](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.1) | Стабильный | [Исходники](1.2.1/android/native/) · [Инструкция](1.2.1/) | [`6334d1d134cb`](https://github.com/chami-vpn/chami-core/tree/6334d1d134cba1a2d276837a66f2fc3c162da428) | [Уведомления](1.2.1/THIRD_PARTY_NOTICES.md) |
 | [1.2.0](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.0) | Стабильный | [Исходники](1.2.0/android/native/) · [Инструкция](1.2.0/) | [`b40cba8bb1d2`](https://github.com/chami-vpn/chami-core/tree/b40cba8bb1d2cd3cadb83abc96a9b1164df6ab4d) | [Уведомления](1.2.0/THIRD_PARTY_NOTICES.md) |
 | [1.1.1](https://github.com/chami-vpn/chami-android/releases/tag/v1.1.1) | Стабильный | [Исходники](1.1.1/android/native/) · [Инструкция](1.1.1/) | [`b40cba8bb1d2`](https://github.com/chami-vpn/chami-core/tree/b40cba8bb1d2cd3cadb83abc96a9b1164df6ab4d) | [Уведомления](1.1.1/THIRD_PARTY_NOTICES.md) |
 | [1.0.1](https://github.com/chami-vpn/chami-android/releases/tag/v1.0.1) | Стабильный | [Исходники](1.0.1/android/native/) · [Инструкция](1.0.1/) | [`b40cba8bb1d2`](https://github.com/chami-vpn/chami-core/tree/b40cba8bb1d2cd3cadb83abc96a9b1164df6ab4d) | [Уведомления](1.0.1/THIRD_PARTY_NOTICES.md) |
