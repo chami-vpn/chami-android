@@ -1,8 +1,8 @@
-# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1, 1.1.1, 1.2.0–1.2.2)
+# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1, 1.1.1, 1.2.0–1.2.3)
 
-В версиях 1.1.1 и 1.2.0–1.2.2 используются AndroidX Core и Core KTX 1.20.0. Для прежних выпусков сохранены сведения о 1.19.1.
+В версиях 1.1.1 и 1.2.0–1.2.3 используются AndroidX Core и Core KTX 1.20.0. Для прежних выпусков сохранены сведения о 1.19.1. Начиная с 1.2.3 вместо `androidx.camera:camera-view` используется `androidx.camera:camera-compose` (`viewfinder-compose`/`viewfinder-core` 1.7.0), а `coreLibraryDesugaring` (`desugar_jdk_libs`) исключён.
 
-Список включает артефакты Gradle из `releaseRuntimeClasspath` и библиотеку `desugar_jdk_libs` из `coreLibraryDesugaring`. Оптимизация релизной сборки может исключать часть кода. Сопроводительные тексты из артефактов собраны в [Android-dependency-notices.txt](Android-dependency-notices.txt).
+Список включает артефакты Gradle из `releaseRuntimeClasspath` и (для выпусков до 1.2.2 включительно) библиотеку `desugar_jdk_libs` из `coreLibraryDesugaring`. Оптимизация релизной сборки может исключать часть кода. Сопроводительные тексты из артефактов собраны в [Android-dependency-notices.txt](Android-dependency-notices.txt).
 
 | Артефакт | Лицензия или источник уведомлений |
 | --- | --- |
@@ -17,10 +17,13 @@
 | `androidx.arch.core:core-runtime:2.2.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.autofill:autofill:1.0.0` | [Apache‑2.0](Apache-2.0.txt) |
 | `androidx.camera.featurecombinationquery:featurecombinationquery:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.camera.viewfinder:viewfinder-compose:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.camera.viewfinder:viewfinder-core:1.5.1` | [Apache‑2.0](Apache-2.0.txt) |
+| `androidx.camera.viewfinder:viewfinder-core:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.camera:camera-camera2-pipe:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.camera:camera-camera2:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.camera:camera-common:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `androidx.camera:camera-compose:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.camera:camera-core:1.7.0` | [BSD-3-Clause](https://opensource.org/licenses/BSD-3-Clause), [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.camera:camera-lifecycle:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `androidx.camera:camera-video:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
