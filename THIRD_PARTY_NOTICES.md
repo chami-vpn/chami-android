@@ -1,14 +1,14 @@
 # Лицензии сторонних компонентов ChaMi VPN для Android
 
-Сведения ниже относятся к Android 1.2.3. Авторские права на сторонние компоненты сохраняются за их правообладателями. Тексты лицензий находятся в папке [licenses](licenses/).
+Сведения ниже относятся к Android 1.2.4. Авторские права на сторонние компоненты сохраняются за их правообладателями. Тексты лицензий находятся в папке [licenses](licenses/).
 
 [Все выпуски, исходники и лицензии](core/README.md)
 
 ## Ядро и обвязка Android
 
-- **Xray-core** — Mozilla Public License 2.0 ([текст](licenses/MPL-2.0.txt)). ChaMi VPN включает изменённую версию ядра из публичного форка. [Исходный проект](https://github.com/XTLS/Xray-core) · [Исходный код ядра для 1.2.3, коммит `a27b590d83a5`](https://github.com/chami-vpn/chami-core/tree/a27b590d83a59fd1bfa671c631f1e7763fc730a4).
-- **AndroidLibXrayLite** — GNU Lesser General Public License v3.0. Изменённая обвязка на основе AndroidLibXrayLite входит в APK в составе `libgojni.so`. [Исходники обвязки](core/1.2.3/android/native/) · [Скрипты сборки](core/1.2.3/tools/) · [Инструкция по перепаковке APK 1.2.3](core/1.2.3/). [Исходный проект](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959) · [LGPL‑3.0](licenses/LGPL-3.0.txt) · [GPL‑3.0](licenses/GPL-3.0.txt).
-- **Go**, © The Go Authors — стандартная библиотека и среда выполнения Go 1.27.5. [Лицензионное уведомление Go](licenses/Go-BSD-3-Clause.txt). [Лицензии общих зависимостей Go-обвязки](core/1.2.3/Go-dependency-notices.txt). Для Xray-core в 1.2.3 используйте [лицензию версии из APK](https://github.com/chami-vpn/chami-core/blob/a27b590d83a59fd1bfa671c631f1e7763fc730a4/LICENSE).
+- **Xray-core** — Mozilla Public License 2.0 ([текст](licenses/MPL-2.0.txt)). ChaMi VPN включает изменённую версию ядра из публичного форка. [Исходный проект](https://github.com/XTLS/Xray-core) · [Исходный код ядра для 1.2.4, коммит `bad4a7a11725`](https://github.com/chami-vpn/chami-core/tree/bad4a7a117250f0ea24ed6ff8881b759e0334a48).
+- **AndroidLibXrayLite** — GNU Lesser General Public License v3.0. Изменённая обвязка на основе AndroidLibXrayLite входит в APK в составе `libgojni.so`. [Исходники обвязки](core/1.2.4/android/native/) · [Скрипты сборки](core/1.2.4/tools/) · [Инструкция по перепаковке APK 1.2.4](core/1.2.4/). [Исходный проект](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959) · [LGPL‑3.0](licenses/LGPL-3.0.txt) · [GPL‑3.0](licenses/GPL-3.0.txt).
+- **Go**, © The Go Authors — стандартная библиотека и среда выполнения Go 1.27.5. [Лицензионное уведомление Go](licenses/Go-BSD-3-Clause.txt). [Лицензии общих зависимостей Go-обвязки](core/1.2.4/Go-dependency-notices.txt). Для Xray-core в 1.2.4 используйте [лицензию версии из APK](https://github.com/chami-vpn/chami-core/blob/bad4a7a117250f0ea24ed6ff8881b759e0334a48/LICENSE).
 
 ## Данные маршрутизации
 

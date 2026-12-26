@@ -1,6 +1,6 @@
-# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1, 1.1.1, 1.2.0–1.2.3)
+# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1, 1.1.1, 1.2.0–1.2.4)
 
-В версиях 1.1.1 и 1.2.0–1.2.3 используются AndroidX Core и Core KTX 1.20.0. Для прежних выпусков сохранены сведения о 1.19.1. Начиная с 1.2.3 вместо `androidx.camera:camera-view` используется `androidx.camera:camera-compose` (`viewfinder-compose`/`viewfinder-core` 1.7.0), а `coreLibraryDesugaring` (`desugar_jdk_libs`) исключён.
+В версиях 1.1.1 и 1.2.0–1.2.4 используются AndroidX Core и Core KTX 1.20.0. Для прежних выпусков сохранены сведения о 1.19.1. Начиная с 1.2.3 вместо `androidx.camera:camera-view` используется `androidx.camera:camera-compose` (`viewfinder-compose`/`viewfinder-core` 1.7.0), а `coreLibraryDesugaring` (`desugar_jdk_libs`) исключён.
 
 Список включает артефакты Gradle из `releaseRuntimeClasspath` и (для выпусков до 1.2.2 включительно) библиотеку `desugar_jdk_libs` из `coreLibraryDesugaring`. Оптимизация релизной сборки может исключать часть кода. Сопроводительные тексты из артефактов собраны в [Android-dependency-notices.txt](Android-dependency-notices.txt).
 
