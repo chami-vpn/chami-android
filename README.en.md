@@ -1,4 +1,4 @@
-> [Download the 1.3.0-dev.2 preview](https://github.com/chami-vpn/chami-android/releases/tag/v1.3.0-dev.2) · Install manually. The stable version is shown below.
+> [Download the 1.3.0-dev.3 preview](https://github.com/chami-vpn/chami-android/releases/tag/v1.3.0-dev.3) · Install manually. The stable version is shown below.
 
 <p align="center">
   <img src="assets/chami-android.svg" width="100%" alt="ChaMi VPN">
