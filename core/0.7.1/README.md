@@ -6,7 +6,7 @@
 
 Версии Xray, Go и инструментов привязки зафиксированы в [go.mod](android/native/go.mod) и [go.sum](android/native/go.sum). Исходники ядра доступны в форке ChaMi на коммите [`ef39934e3a31`](https://github.com/chami-vpn/chami-core/tree/ef39934e3a318d451e0231639c5af915e144bfc4).
 
-[Релиз 0.7.1](https://github.com/chami-vpn/chami-android/releases/tag/v0.7.1) · [Скрипты сборки](tools/) · [Уведомления Go](Go-dependency-notices.txt)
+[Скрипты сборки](tools/) · [Уведомления Go](Go-dependency-notices.txt)
 
 ## Соберите библиотеку
 
@@ -29,7 +29,7 @@ python3 tools/build-android-core.py build
 
 ## Перепакуйте APK и подпишите своим ключом
 
-Скачайте [исходный APK Android 0.7.1](https://github.com/chami-vpn/chami-android/releases/download/v0.7.1/ChaMi-Android.apk) и поместите его в текущую папку. Его SHA‑256 указан ниже.
+Если у вас сохранился APK версии 0.7.1, поместите его в текущую папку под именем `ChaMi-Android.apk` и сверьте SHA-256 со значением ниже.
 
 ```text
 37daf52b8f6924172ad9b0e2280cad457b84c8b88c9725f5d95ca5d9d3acd7e3
