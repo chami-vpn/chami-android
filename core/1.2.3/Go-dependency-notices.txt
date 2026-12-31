@@ -1,4 +1,4 @@
-License and notice files for Go modules in the Android 1.2.2 ARM64 binary.
+License and notice files for Go modules in the Android 1.2.3 ARM64 binary.
 
 ========================================================================
 github.com/apernet/quic-go v0.65.1-0.20261109005002-2895f039137a — LICENSE
@@ -26,7 +26,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ========================================================================
-github.com/chami-vpn/chami-core v1.2.0 — LICENSE
+github.com/chami-vpn/chami-core v1.2.3 — LICENSE
 ========================================================================
 Mozilla Public License Version 2.0
 ==================================
