@@ -1,4 +1,4 @@
-Licenses and notices for Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1, 1.1.1, 1.2.0–1.2.2).
+Licenses and notices for shared Android dependencies. See Android-runtime-dependencies.md for version details.
 
 ========================================================================
 Android APK — META-INF/androidx/annotation/annotation/LICENSE.txt
@@ -12,10 +12,13 @@ androidx.activity:activity-ktx:1.13.0 — META-INF/androidx/activity/activity-kt
 androidx.activity:activity:1.13.0 — META-INF/androidx/activity/activity/LICENSE.txt
 androidx.annotation:annotation-jvm:1.10.0 — META-INF/androidx/annotation/annotation/LICENSE.txt
 androidx.camera.featurecombinationquery:featurecombinationquery:1.7.0 — META-INF/androidx/camera/featurecombinationquery/featurecombinationquery/LICENSE.txt
+androidx.camera.viewfinder:viewfinder-compose:1.7.0 — META-INF/androidx/camera/viewfinder/viewfinder-compose/LICENSE.txt
 androidx.camera.viewfinder:viewfinder-core:1.5.1 — META-INF/androidx/camera/viewfinder/viewfinder-core/LICENSE.txt
+androidx.camera.viewfinder:viewfinder-core:1.7.0 — META-INF/androidx/camera/viewfinder/viewfinder-core/LICENSE.txt
 androidx.camera:camera-camera2-pipe:1.7.0 — META-INF/androidx/camera/camera-camera2-pipe/LICENSE.txt
 androidx.camera:camera-camera2:1.7.0 — META-INF/androidx/camera/camera-camera2/LICENSE.txt
 androidx.camera:camera-common:1.7.0 — META-INF/androidx/camera/camera-common/LICENSE.txt
+androidx.camera:camera-compose:1.7.0 — META-INF/androidx/camera/camera-compose/LICENSE.txt
 androidx.camera:camera-core:1.7.0 — META-INF/androidx/camera/camera-core/LICENSE.txt
 androidx.camera:camera-lifecycle:1.7.0 — META-INF/androidx/camera/camera-lifecycle/LICENSE.txt
 androidx.camera:camera-video:1.7.0 — META-INF/androidx/camera/camera-video/LICENSE.txt
