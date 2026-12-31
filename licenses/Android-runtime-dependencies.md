@@ -1,4 +1,4 @@
-# Зависимости Android (0.7.0–0.7.3, 0.8.0–0.8.3, 1.0.0–1.0.1, 1.1.1, 1.2.0–1.2.4)
+# Зависимости ChaMi VPN для Android
 
 В версиях 1.1.1 и 1.2.0–1.2.4 используются AndroidX Core и Core KTX 1.20.0. Для прежних выпусков сохранены сведения о 1.19.1. Начиная с 1.2.3 вместо `androidx.camera:camera-view` используется `androidx.camera:camera-compose` (`viewfinder-compose`/`viewfinder-core` 1.7.0), а `coreLibraryDesugaring` (`desugar_jdk_libs`) исключён.
 
