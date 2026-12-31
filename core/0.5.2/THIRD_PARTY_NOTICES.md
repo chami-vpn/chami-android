@@ -1,6 +1,6 @@
 # Лицензии ChaMi VPN для Android 0.5.2
 
-[Выпуск 0.5.2](https://github.com/chami-vpn/chami-android/releases/tag/v0.5.2) · [Обвязка и сборка](README.md) · [Все версии](../README.md)
+[Обвязка и сборка](README.md) · [Доступные выпуски](../README.md)
 
 ## Ядро и обвязка Android
 
