@@ -4,6 +4,7 @@
 
 | Выпуск | Статус | Обвязка и сборка | Xray-core | Лицензии |
 | --- | --- | --- | --- | --- |
+| [1.3.0-dev.5](https://github.com/chami-vpn/chami-android/releases/tag/v1.3.0-dev.5) | Предварительный | [Исходники](1.3.0-dev.5/android/native/) · [Инструкция](1.3.0-dev.5/) | [`2e29d58f77ae`](https://github.com/chami-vpn/chami-core/tree/2e29d58f77ae1af03e0ec79947baaadd9ee14073) | [Уведомления](1.3.0-dev.5/THIRD_PARTY_NOTICES.md) |
 | [1.3.0-dev.4](https://github.com/chami-vpn/chami-android/releases/tag/v1.3.0-dev.4) | Предварительный | [Исходники](1.3.0-dev.4/android/native/) · [Инструкция](1.3.0-dev.4/) | [`2e29d58f77ae`](https://github.com/chami-vpn/chami-core/tree/2e29d58f77ae1af03e0ec79947baaadd9ee14073) | [Уведомления](1.3.0-dev.4/THIRD_PARTY_NOTICES.md) |
 | [1.3.0-dev.3](https://github.com/chami-vpn/chami-android/releases/tag/v1.3.0-dev.3) | Предварительный | [Исходники](1.3.0-dev.3/android/native/) · [Инструкция](1.3.0-dev.3/) | [`2e29d58f77ae`](https://github.com/chami-vpn/chami-core/tree/2e29d58f77ae1af03e0ec79947baaadd9ee14073) | [Уведомления](1.3.0-dev.3/THIRD_PARTY_NOTICES.md) |
 | [1.3.0-dev.2](https://github.com/chami-vpn/chami-android/releases/tag/v1.3.0-dev.2) | Предварительный | [Исходники](1.3.0-dev.2/android/native/) · [Инструкция](1.3.0-dev.2/) | [`2e29d58f77ae`](https://github.com/chami-vpn/chami-core/tree/2e29d58f77ae1af03e0ec79947baaadd9ee14073) | [Уведомления](1.3.0-dev.2/THIRD_PARTY_NOTICES.md) |
