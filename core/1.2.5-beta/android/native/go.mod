@@ -2,11 +2,10 @@ module github.com/2dust/AndroidLibXrayLite
 
 go 1.27.5
 
-replace github.com/xtls/xray-core => github.com/chami-vpn/chami-core v1.2.5-0.20261228073346-2e29d58f77ae
-
 require (
-	github.com/xtls/xray-core v1.260327.1-0.20261109052709-676eaf66f8f0
+	github.com/xtls/xray-core v1.260327.1-0.20261231044821-b1ed35bdafa1 // XTLS/Xray-core v26.12.31
 	golang.org/x/mobile v0.0.0-20261117202452-47699113848a
+	google.golang.org/protobuf v1.36.12
 )
 
 require (
@@ -14,7 +13,6 @@ require (
 	github.com/ghodss/yaml v1.0.1-0.20220118164431-d8423dcdf344 // indirect
 	github.com/google/gopacket v1.1.19 // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/huin/goupnp v1.2.0 // indirect
 	github.com/jackpal/go-nat-pmp v1.0.2 // indirect
 	github.com/juju/ratelimit v1.0.2 // indirect
@@ -56,7 +54,6 @@ require (
 	golang.zx2c4.com/wireguard/windows v1.1.1 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260921155816-b14227669459 // indirect
 	google.golang.org/grpc v1.86.0 // indirect
-	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 	layeh.com/gopher-luar v1.0.11 // indirect
 	lukechampine.com/blake3 v1.5.3 // indirect

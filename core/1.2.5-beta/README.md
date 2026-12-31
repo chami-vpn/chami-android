@@ -1,12 +1,12 @@
-# Go-обвязка ядра ChaMi VPN для Android 1.3.0-dev.1
+# Go-обвязка ядра ChaMi VPN для Android 1.2.5-beta
 
-Эта папка содержит исходники Go-обвязки, из которой собрана `libgojni.so` для Android **1.3.0-dev.1**, и скрипты для сборки библиотеки и повторной упаковки APK.
+Эта папка содержит исходники Go-обвязки, из которой собрана `libgojni.so` для Android **1.2.5-beta**, и скрипты для сборки библиотеки и повторной упаковки APK.
 
-Обвязка основана на [AndroidLibXrayLite, коммит `2ffe5f794a32b`](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959). ChaMi VPN изменил набор доступных Android-методов, запуск и остановку ядра и обработку файлов геоданных. [LGPL‑3.0](android/native/LICENSE) · [GPL‑3.0](../../licenses/GPL-3.0.txt) · [Уведомления о сторонних компонентах для 1.3.0-dev.1](THIRD_PARTY_NOTICES.md)
+Обвязка основана на [AndroidLibXrayLite, коммит `2ffe5f794a32b`](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959). ChaMi VPN изменил набор доступных Android-методов, запуск и остановку ядра и обработку файлов геоданных. [LGPL‑3.0](android/native/LICENSE) · [GPL‑3.0](../../licenses/GPL-3.0.txt) · [Уведомления о сторонних компонентах для 1.2.5-beta](THIRD_PARTY_NOTICES.md)
 
-ChaMi Core v26.12.28 используется через директиву `replace`. Версии Xray, Go и инструментов привязки зафиксированы в [go.mod](android/native/go.mod) и [go.sum](android/native/go.sum). Исходники ядра доступны в форке ChaMi на коммите [`2e29d58f77ae`](https://github.com/chami-vpn/chami-core/tree/2e29d58f77ae1af03e0ec79947baaadd9ee14073).
+В этой сборке используется официальный [Xray-core v26.12.31](https://github.com/XTLS/Xray-core/tree/b1ed35bdafa1625a8764fe8df95009fc66df0841). Версии и контрольные суммы зависимостей указаны в [go.mod](android/native/go.mod) и [go.sum](android/native/go.sum).
 
-[Релиз 1.3.0-dev.1](https://github.com/chami-vpn/chami-android/releases/tag/v1.3.0-dev.1) · [Скрипты сборки](tools/) · [Уведомления Go](Go-dependency-notices.txt)
+[Релиз 1.2.5-beta](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta) · [Скрипты сборки](tools/) · [Уведомления Go](Go-dependency-notices.txt)
 
 ## Соберите библиотеку
 
@@ -15,8 +15,8 @@ ChaMi Core v26.12.28 используется через директиву `rep
 Клонируйте репозиторий и перейдите в эту папку.
 
 ```sh
-git clone --branch v1.3.0-dev.1 --depth 1 https://github.com/chami-vpn/chami-android.git
-cd chami-android/core/1.3.0-dev.1
+git clone --branch v1.2.5-beta --depth 1 https://github.com/chami-vpn/chami-android.git
+cd chami-android/core/1.2.5-beta
 ```
 
 Внесите нужные изменения в `android/native/`. Сохраните сигнатуры экспортируемых вызовов Go, чтобы новая библиотека подошла к существующему коду в APK. Затем запустите скрипт.
@@ -31,10 +31,10 @@ python3 tools/build-android-core.py build
 
 При запуске копии, подписанной собственным ключом, приложение покажет экран «Неофициальная версия» и заблокирует подключение. Для использования VPN установите официальный APK.
 
-Скачайте [исходный APK Android 1.3.0-dev.1](https://github.com/chami-vpn/chami-android/releases/download/v1.3.0-dev.1/ChaMi-Android.apk) и поместите его в текущую папку. Его SHA‑256 указан ниже.
+Скачайте [исходный APK Android 1.2.5-beta](https://github.com/chami-vpn/chami-android/releases/download/v1.2.5-beta/ChaMi-Android.apk) и поместите его в текущую папку. Его SHA‑256 указан ниже.
 
 ```text
-bdc5a858f3113c1f973da2fe1692ee0a24793736d4d6cbc32064cb8205f9803c
+dc87ef0b27bd0520f54da293f36ea96fe4f0e5abf73d17a567a664c8a57301a1
 ```
 
 Скрипт создаёт отдельный APK, заменяет в нём `libgojni.so` для архитектур исходного APK и удаляет старую подпись. Готовые DEX-файлы, ресурсы и базы маршрутизации берутся из исходного APK.

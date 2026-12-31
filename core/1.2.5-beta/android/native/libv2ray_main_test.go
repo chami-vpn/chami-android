@@ -7,7 +7,9 @@ import (
 	"path/filepath"
 	"testing"
 
+	"github.com/xtls/xray-core/common/geodata"
 	corefilesystem "github.com/xtls/xray-core/common/platform/filesystem"
+	"google.golang.org/protobuf/proto"
 )
 
 type testCoreCallbacks struct{}
@@ -231,5 +233,133 @@ func TestStopLoopBeforeStartLoopCancelsStartup(t *testing.T) {
 	}
 	if controller.IsRunning() {
 		t.Fatal("expected controller not to be running after canceled StartLoop")
+	}
+}
+
+func TestMobileConfigGuards(t *testing.T) {
+	for _, key := range []string{"HYSTERIA_BBR_DEBUG", "HYSTERIA_BRUTAL_DEBUG", "CHAMI_ENV_TEST"} {
+		t.Setenv(key, "unchanged")
+	}
+	raw := `{"env":{"CHAMI_ENV_TEST":"unsafe"},"outbounds":[{"protocol":"freedom","streamSettings":{"finalmask":{"quicParams":{"debug":true}}}}]}`
+	if err := ValidateConfig(raw); err != nil {
+		t.Fatal(err)
+	}
+	for _, key := range []string{"HYSTERIA_BBR_DEBUG", "HYSTERIA_BRUTAL_DEBUG", "CHAMI_ENV_TEST"} {
+		if got := os.Getenv(key); got != "unchanged" {
+			t.Fatalf("%s changed to %q", key, got)
+		}
+	}
+	for _, stream := range []string{
+		`{"xhttpSettings":{"sessionIDTable":"hex","sessionIDLength":"16-257"}}`,
+		`{"splithttpSettings":{"extra":{"sessionIDTable":"hex","sessionIDLength":257}}}`,
+		`{"xhttpSettings":{"downloadSettings":{"xhttpSettings":{"sessionIDTable":"hex","sessionIDLength":257}}}}`,
+	} {
+		if err := ValidateConfig(`{"outbounds":[{"protocol":"freedom","streamSettings":` + stream + `}]}`); err == nil {
+			t.Fatalf("accepted out-of-range XHTTP settings: %s", stream)
+		}
+	}
+	for _, raw := range []string{`{"outbounds":[{"protocol":"unknown-protocol"}]}`, `{}` + `{}`} {
+		if err := ValidateConfig(raw); err == nil {
+			t.Fatalf("accepted invalid config %s", raw)
+		}
+	}
+	if err := ValidateConfig(`{"outbounds":[{"protocol":"freedom","streamSettings":{"network":"xhttp","xhttpSettings":{"sessionIDTable":"hex","sessionIDLength":"16-32"}}}]}`); err != nil {
+		t.Fatal(err)
+	}
+}
+
+func TestXHTTPDefaultIDLength(t *testing.T) {
+	// Without a custom table the client uses UUIDs and the length defaults to zero.
+	if err := ValidateConfig(`{"outbounds":[{"protocol":"freedom","streamSettings":{"network":"xhttp","xhttpSettings":{"sessionIDLength":0}}}]}`); err != nil {
+		t.Fatal(err)
+	}
+}
+
+func TestGeoValidationAndLiveReload(t *testing.T) {
+	root := t.TempDir()
+	t.Setenv(coreAsset, root)
+	t.Setenv(coreCert, root)
+	InitCoreEnv(root, "")
+	t.Cleanup(func() {
+		assetRootMu.Lock()
+		assetRoot = ""
+		assetRootMu.Unlock()
+	})
+	write := func(dir, file string, msg proto.Message) {
+		t.Helper()
+		raw, err := proto.Marshal(msg)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if err := os.WriteFile(filepath.Join(dir, file), raw, 0600); err != nil {
+			t.Fatal(err)
+		}
+	}
+	writePair := func(dir string, octet byte, host string) {
+		t.Helper()
+		write(dir, "geoip.dat", &geodata.GeoIPList{Entry: []*geodata.GeoIP{{
+			Code: "PRIVATE", Cidr: []*geodata.CIDR{{Ip: []byte{octet, 0, 0, 0}, Prefix: 8}},
+		}}})
+		write(dir, "geosite.dat", &geodata.GeoSiteList{Entry: []*geodata.GeoSite{{
+			Code: "CN", Domain: []*geodata.Domain{{Type: geodata.Domain_Full, Value: host}},
+		}}})
+	}
+	writePair(root, 10, "before.test")
+	if err := ReloadGeoData(); err != nil {
+		t.Fatal(err)
+	}
+	ips, err := geodata.ParseIPRules([]string{"geoip:private"})
+	if err != nil {
+		t.Fatal(err)
+	}
+	ip, err := geodata.IPReg.BuildIPMatcher(ips)
+	if err != nil {
+		t.Fatal(err)
+	}
+	sites, err := geodata.ParseDomainRules([]string{"geosite:cn"}, geodata.Domain_Substr)
+	if err != nil {
+		t.Fatal(err)
+	}
+	site, err := geodata.DomainReg.BuildDomainMatcher(sites)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, file := range []string{"geoip.dat", "geosite.dat"} {
+		bad, err := os.MkdirTemp(root, "bad-")
+		if err != nil {
+			t.Fatal(err)
+		}
+		writePair(bad, 11, "bad.test")
+		if err := os.WriteFile(filepath.Join(bad, file), []byte{0xff}, 0600); err != nil {
+			t.Fatal(err)
+		}
+		if err := ValidateGeoData(filepath.Base(bad)); err == nil {
+			t.Fatalf("accepted broken %s", file)
+		}
+	}
+	candidate, err := os.MkdirTemp(root, "candidate-")
+	if err != nil {
+		t.Fatal(err)
+	}
+	writePair(candidate, 11, "after.test")
+	if err := ValidateGeoData(filepath.Base(candidate)); err != nil {
+		t.Fatal(err)
+	}
+	if !ip.Match(net.IP{10, 0, 0, 1}) || !site.MatchAny("before.test") || site.MatchAny("after.test") {
+		t.Fatal("validation affected live Geo rules")
+	}
+	for _, name := range []string{"geoip.dat", "geosite.dat"} {
+		if err := os.Rename(filepath.Join(candidate, name), filepath.Join(root, name)); err != nil {
+			t.Fatal(err)
+		}
+	}
+	if err := os.Remove(candidate); err != nil {
+		t.Fatal(err)
+	}
+	if err := ReloadGeoData(); err != nil {
+		t.Fatal(err)
+	}
+	if ip.Match(net.IP{10, 0, 0, 1}) || !ip.Match(net.IP{11, 0, 0, 1}) || site.MatchAny("before.test") || !site.MatchAny("after.test") {
+		t.Fatal("live Geo rules were not reloaded")
 	}
 }

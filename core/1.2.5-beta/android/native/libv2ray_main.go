@@ -19,7 +19,6 @@ import (
 	corecommlog "github.com/xtls/xray-core/common/log"
 	corefilesystem "github.com/xtls/xray-core/common/platform/filesystem"
 	core "github.com/xtls/xray-core/core"
-	coreserial "github.com/xtls/xray-core/infra/conf/serial"
 	_ "github.com/xtls/xray-core/main/distro/all"
 	mobasset "golang.org/x/mobile/asset"
 )
@@ -72,11 +71,10 @@ func setEnvVariable(key, value string) {
 }
 
 var (
-	assetRootMu    sync.RWMutex
-	assetRoot      string
-	logHandlerOnce sync.Once
-	gcTuneOnce     sync.Once
-	tunFdMu        sync.Mutex
+	assetRootMu sync.RWMutex
+	assetRoot   string
+	gcTuneOnce  sync.Once
+	tunFdMu     sync.Mutex
 )
 
 func recoverToError(err *error) {
@@ -86,7 +84,11 @@ func recoverToError(err *error) {
 }
 
 func init() {
-	corefilesystem.SetFileReader(readAssetFile)
+	// Install the process-wide hooks once, before any controllers or validators run.
+	corefilesystem.NewFileReader = readAssetFile
+	coreapplog.HandlerCreators[coreapplog.LogType_Console] = func(coreapplog.LogType, coreapplog.HandlerCreatorOptions) (corecommlog.Handler, error) {
+		return corecommlog.NewLogger(createStdoutLogWriter()), nil
+	}
 }
 
 func readAssetFile(path string) (io.ReadCloser, error) {
@@ -158,19 +160,7 @@ func InitCoreEnv(envPath string, key string) {
 }
 
 // NewCoreController initializes and returns a new CoreController instance
-// Sets up the console log handler and associates it with the provided callback handler
 func NewCoreController(s CoreCallbackHandler) *CoreController {
-	logHandlerOnce.Do(func() {
-		if err := coreapplog.RegisterHandlerCreator(
-			coreapplog.LogType_Console,
-			func(lt coreapplog.LogType, options coreapplog.HandlerCreatorOptions) (corecommlog.Handler, error) {
-				return corecommlog.NewLogger(createStdoutLogWriter()), nil
-			},
-		); err != nil {
-			log.Printf("Failed to register log handler: %v", err)
-		}
-	})
-
 	return &CoreController{
 		CallbackHandler: s,
 	}
@@ -262,7 +252,7 @@ func (x *CoreController) StopLoop() (err error) {
 func ValidateConfig(content string) (err error) {
 	defer recoverToError(&err)
 
-	err = coreserial.ValidateJSONConfig(strings.NewReader(content))
+	_, err = buildMobileConfig(content)
 	if err != nil {
 		return fmt.Errorf("config error: %w", err)
 	}
@@ -276,14 +266,15 @@ func ValidateGeoData(relative string) (err error) {
 	if err != nil {
 		return err
 	}
-	if err := geodata.ValidateIPRules(ipRules); err != nil {
+	if _, err := geodata.IPReg.BuildIPMatcher(ipRules); err != nil {
 		return err
 	}
 	domainRules, err := geodata.ParseDomainRules([]string{"ext-domain:" + relative + "/geosite.dat:cn"}, geodata.Domain_Substr)
 	if err != nil {
 		return err
 	}
-	return geodata.ValidateDomainRules(domainRules)
+	_, err = geodata.DomainReg.BuildDomainMatcher(domainRules)
+	return err
 }
 
 func ReloadGeoData() (err error) {
@@ -328,7 +319,7 @@ func (x *CoreController) doStartLoop(startCtx context.Context, startCancel conte
 	if err := startCtx.Err(); err != nil {
 		return fmt.Errorf("startup canceled: %w", err)
 	}
-	config, err := coreserial.LoadJSONConfig(strings.NewReader(configContent))
+	config, err := buildMobileConfig(configContent)
 	if err != nil {
 		return fmt.Errorf("config error: %w", err)
 	}

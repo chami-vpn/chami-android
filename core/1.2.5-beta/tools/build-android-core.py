@@ -92,6 +92,12 @@ def build(destination, force):
                 shutil.copyfile(source, module / source.name)
         run("go", "mod", "download")
         run("go", "mod", "verify")
+        xray = json.loads(subprocess.check_output(
+            ["go", "list", "-mod=readonly", "-m", "-json", "github.com/xtls/xray-core"],
+            cwd=module, env=env, text=True))
+        if "Replace" in xray or not xray.get("Sum"):
+            raise RuntimeError("Expected the official Xray module with a pinned checksum")
+        expected_core = ["dep", xray["Path"], xray["Version"], xray["Sum"]]
         # gomobile puts the absolute path of the local replacement in Go build info,
         # even with -trimpath. Copy our staged module next to each generated go.mod.
         # Apply the change to the build tool only in a temporary copy, leaving GOMODCACHE intact.
@@ -132,6 +138,9 @@ def build(destination, force):
                 with aar.open(name) as source, library.open("wb") as target:
                     shutil.copyfileobj(source, target)
                 info = subprocess.check_output(["go", "version", "-m", str(library)], env=env, text=True)
+                deps = [line.split() for line in info.splitlines() if "github.com/xtls/xray-core" in line]
+                if deps != [expected_core]:
+                    raise RuntimeError(f"Unexpected Xray module in {name}")
                 if str(module) in info or "./androidnative" not in info:
                     raise RuntimeError(f"Unexpected local module path in {name}")
                 if info.splitlines()[0].split()[-1] != f"go{go_version}":
