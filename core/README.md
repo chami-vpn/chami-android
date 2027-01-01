@@ -4,6 +4,7 @@
 
 | Выпуск | Статус | Обвязка и сборка | Xray-core | Лицензии |
 | --- | --- | --- | --- | --- |
+| [1.2.5-beta.6](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta.6) | Предварительный | [Исходники](1.2.5-beta.6/android/native/) · [Инструкция](1.2.5-beta.6/) | [`b1ed35bdafa1`](https://github.com/XTLS/Xray-core/tree/b1ed35bdafa1625a8764fe8df95009fc66df0841) | [Уведомления](1.2.5-beta.6/THIRD_PARTY_NOTICES.md) |
 | [1.2.5-beta.5](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta.5) | Предварительный | [Исходники](1.2.5-beta.5/android/native/) · [Инструкция](1.2.5-beta.5/) | [`b1ed35bdafa1`](https://github.com/XTLS/Xray-core/tree/b1ed35bdafa1625a8764fe8df95009fc66df0841) | [Уведомления](1.2.5-beta.5/THIRD_PARTY_NOTICES.md) |
 | [1.2.5-beta.4](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta.4) | Предварительный | [Исходники](1.2.5-beta.4/android/native/) · [Инструкция](1.2.5-beta.4/) | [`b1ed35bdafa1`](https://github.com/XTLS/Xray-core/tree/b1ed35bdafa1625a8764fe8df95009fc66df0841) | [Уведомления](1.2.5-beta.4/THIRD_PARTY_NOTICES.md) |
 | [1.2.5-beta.3](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta.3) | Предварительный | [Исходники](1.2.5-beta.3/android/native/) · [Инструкция](1.2.5-beta.3/) | [`b1ed35bdafa1`](https://github.com/XTLS/Xray-core/tree/b1ed35bdafa1625a8764fe8df95009fc66df0841) | [Уведомления](1.2.5-beta.3/THIRD_PARTY_NOTICES.md) |
