@@ -1,4 +1,4 @@
-> [Скачать тестовую сборку 1.2.5-beta.3](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta.3) · Установка вручную. Ниже представлена стабильная версия.
+> [Скачать тестовую сборку 1.2.5-beta.4](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta.4) · Установка вручную. Ниже представлена стабильная версия.
 
 <p align="center">
   <img src="assets/chami-android.svg" width="100%" alt="ChaMi VPN">
