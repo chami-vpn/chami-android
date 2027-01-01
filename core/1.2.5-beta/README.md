@@ -1,12 +1,12 @@
-# Go-обвязка ядра ChaMi VPN для Android 1.2.5-beta
+# Go-обвязка ядра ChaMi VPN для Android 1.2.5-beta.1
 
-Эта папка содержит исходники Go-обвязки, из которой собрана `libgojni.so` для Android **1.2.5-beta**, и скрипты для сборки библиотеки и повторной упаковки APK.
+Эта папка содержит исходники Go-обвязки, из которой собрана `libgojni.so` для Android **1.2.5-beta.1**, и скрипты для сборки библиотеки и повторной упаковки APK.
 
-Обвязка основана на [AndroidLibXrayLite, коммит `2ffe5f794a32b`](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959). ChaMi VPN изменил набор доступных Android-методов, запуск и остановку ядра и обработку файлов геоданных. [LGPL‑3.0](android/native/LICENSE) · [GPL‑3.0](../../licenses/GPL-3.0.txt) · [Уведомления о сторонних компонентах для 1.2.5-beta](THIRD_PARTY_NOTICES.md)
+Обвязка основана на [AndroidLibXrayLite, коммит `2ffe5f794a32b`](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959). ChaMi VPN изменил набор доступных Android-методов, запуск и остановку ядра и обработку файлов геоданных. [LGPL‑3.0](android/native/LICENSE) · [GPL‑3.0](../../licenses/GPL-3.0.txt) · [Уведомления о сторонних компонентах для 1.2.5-beta.1](THIRD_PARTY_NOTICES.md)
 
 В этой сборке используется официальный [Xray-core v26.12.31](https://github.com/XTLS/Xray-core/tree/b1ed35bdafa1625a8764fe8df95009fc66df0841). Версии и контрольные суммы зависимостей указаны в [go.mod](android/native/go.mod) и [go.sum](android/native/go.sum).
 
-[Релиз 1.2.5-beta](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta) · [Скрипты сборки](tools/) · [Уведомления Go](Go-dependency-notices.txt)
+[Релиз 1.2.5-beta.1](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta) · [Скрипты сборки](tools/) · [Уведомления Go](Go-dependency-notices.txt)
 
 ## Соберите библиотеку
 
@@ -31,7 +31,7 @@ python3 tools/build-android-core.py build
 
 При запуске копии, подписанной собственным ключом, приложение покажет экран «Неофициальная версия» и заблокирует подключение. Для использования VPN установите официальный APK.
 
-Скачайте [исходный APK Android 1.2.5-beta](https://github.com/chami-vpn/chami-android/releases/download/v1.2.5-beta/ChaMi-Android.apk) и поместите его в текущую папку. Его SHA‑256 указан ниже.
+Скачайте [исходный APK Android 1.2.5-beta.1](https://github.com/chami-vpn/chami-android/releases/download/v1.2.5-beta/ChaMi-Android.apk) и поместите его в текущую папку. Его SHA‑256 указан ниже.
 
 ```text
 dc87ef0b27bd0520f54da293f36ea96fe4f0e5abf73d17a567a664c8a57301a1

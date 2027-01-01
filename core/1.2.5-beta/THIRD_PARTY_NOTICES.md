@@ -1,11 +1,11 @@
-# Лицензии ChaMi VPN для Android 1.2.5-beta
+# Лицензии ChaMi VPN для Android 1.2.5-beta.1
 
-[Выпуск 1.2.5-beta](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta) · [Обвязка и сборка](README.md) · [Все версии](../README.md)
+[Выпуск 1.2.5-beta.1](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta) · [Обвязка и сборка](README.md) · [Все версии](../README.md)
 
 ## Ядро и обвязка Android
 
 - **[Xray-core v26.12.31](https://github.com/XTLS/Xray-core/tree/b1ed35bdafa1625a8764fe8df95009fc66df0841)** — Mozilla Public License 2.0 ([текст](../../licenses/MPL-2.0.txt)).
-- **AndroidLibXrayLite** — GNU Lesser General Public License v3.0. Изменённая обвязка на основе AndroidLibXrayLite входит в APK в составе `libgojni.so`. [Исходники обвязки](android/native/) · [Скрипты сборки](tools/) · [Инструкция по перепаковке APK 1.2.5-beta](README.md). [Исходный проект](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959) · [LGPL‑3.0](../../licenses/LGPL-3.0.txt) · [GPL‑3.0](../../licenses/GPL-3.0.txt).
+- **AndroidLibXrayLite** — GNU Lesser General Public License v3.0. Изменённая обвязка на основе AndroidLibXrayLite входит в APK в составе `libgojni.so`. [Исходники обвязки](android/native/) · [Скрипты сборки](tools/) · [Инструкция по перепаковке APK 1.2.5-beta.1](README.md). [Исходный проект](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959) · [LGPL‑3.0](../../licenses/LGPL-3.0.txt) · [GPL‑3.0](../../licenses/GPL-3.0.txt).
 - **Go**, © The Go Authors — стандартная библиотека и среда выполнения Go 1.27.5. [Лицензионное уведомление Go](../../licenses/Go-BSD-3-Clause.txt). [Лицензии общих зависимостей Go-обвязки](Go-dependency-notices.txt).
 
 ## Данные маршрутизации
