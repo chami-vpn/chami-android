@@ -8,8 +8,11 @@ Android APK — META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt
 Android APK — META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt
 Android APK — META-INF/androidx/room/room-common/LICENSE.txt
 androidx.activity:activity-compose:1.13.0 — META-INF/androidx/activity/activity-compose/LICENSE.txt
+androidx.activity:activity-compose:1.13.1 — META-INF/androidx/activity/activity-compose/LICENSE.txt
 androidx.activity:activity-ktx:1.13.0 — META-INF/androidx/activity/activity-ktx/LICENSE.txt
+androidx.activity:activity-ktx:1.13.1 — META-INF/androidx/activity/activity-ktx/LICENSE.txt
 androidx.activity:activity:1.13.0 — META-INF/androidx/activity/activity/LICENSE.txt
+androidx.activity:activity:1.13.1 — META-INF/androidx/activity/activity/LICENSE.txt
 androidx.annotation:annotation-jvm:1.10.0 — META-INF/androidx/annotation/annotation/LICENSE.txt
 androidx.camera.featurecombinationquery:featurecombinationquery:1.7.0 — META-INF/androidx/camera/featurecombinationquery/featurecombinationquery/LICENSE.txt
 androidx.camera.viewfinder:viewfinder-compose:1.7.0 — META-INF/androidx/camera/viewfinder/viewfinder-compose/LICENSE.txt

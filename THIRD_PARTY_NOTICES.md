@@ -1,18 +1,18 @@
-# Лицензии сторонних компонентов ChaMi VPN для Android
+# Лицензии ChaMi для Android 1.3.0
 
-Сведения ниже относятся к Android 1.2.4. Авторские права на сторонние компоненты сохраняются за их правообладателями. Тексты лицензий находятся в папке [licenses](licenses/).
+[Выпуск 1.3.0](https://github.com/chami-vpn/chami-android/releases/tag/v1.3.0) · [Обвязка и сборка](core/1.3.0/README.md) · [Все версии](core/README.md)
 
-[Все выпуски, исходники и лицензии](core/README.md)
+Авторские права на сторонние компоненты сохраняются за их правообладателями. Тексты лицензий находятся в папке [licenses](licenses/).
 
 ## Ядро и обвязка Android
 
-- **Xray-core** — Mozilla Public License 2.0 ([текст](licenses/MPL-2.0.txt)). ChaMi VPN включает изменённую версию ядра из публичного форка. [Исходный проект](https://github.com/XTLS/Xray-core) · [Исходный код ядра для 1.2.4, коммит `bad4a7a11725`](https://github.com/chami-vpn/chami-core/tree/bad4a7a117250f0ea24ed6ff8881b759e0334a48).
-- **AndroidLibXrayLite** — GNU Lesser General Public License v3.0. Изменённая обвязка на основе AndroidLibXrayLite входит в APK в составе `libgojni.so`. [Исходники обвязки](core/1.2.4/android/native/) · [Скрипты сборки](core/1.2.4/tools/) · [Инструкция по перепаковке APK 1.2.4](core/1.2.4/). [Исходный проект](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959) · [LGPL‑3.0](licenses/LGPL-3.0.txt) · [GPL‑3.0](licenses/GPL-3.0.txt).
-- **Go**, © The Go Authors — стандартная библиотека и среда выполнения Go 1.27.5. [Лицензионное уведомление Go](licenses/Go-BSD-3-Clause.txt). [Лицензии общих зависимостей Go-обвязки](core/1.2.4/Go-dependency-notices.txt). Для Xray-core в 1.2.4 используйте [лицензию версии из APK](https://github.com/chami-vpn/chami-core/blob/bad4a7a117250f0ea24ed6ff8881b759e0334a48/LICENSE).
+- **[Xray-core v26.12.31](https://github.com/XTLS/Xray-core/tree/b1ed35bdafa1625a8764fe8df95009fc66df0841)** — Mozilla Public License 2.0 ([текст](licenses/MPL-2.0.txt)).
+- **AndroidLibXrayLite** — GNU Lesser General Public License v3.0. Изменённая обвязка на основе AndroidLibXrayLite входит в APK в составе `libgojni.so`. [Исходники обвязки](core/1.3.0/android/native/) · [Скрипты сборки](core/1.3.0/tools/) · [Инструкция по перепаковке APK 1.3.0](core/1.3.0/README.md). [Исходный проект](https://github.com/2dust/AndroidLibXrayLite/tree/2ffe5f794a32ba15b122e177b5acffc6f11c4959) · [LGPL‑3.0](licenses/LGPL-3.0.txt) · [GPL‑3.0](licenses/GPL-3.0.txt).
+- **Go**, © The Go Authors — стандартная библиотека и среда выполнения Go 1.27.5. [Лицензионное уведомление Go](licenses/Go-BSD-3-Clause.txt). [Лицензии общих зависимостей Go-обвязки](core/1.3.0/Go-dependency-notices.txt).
 
 ## Данные маршрутизации
 
-**Loyalsoldier/v2ray-rules-dat** — проект распространяется по [GPL‑3.0](licenses/GPL-3.0.txt). Файлы `geoip.dat` и `geosite.dat` взяты из выпуска [`202612252203`](https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202612252203). Скрипты сборки и сведения об источниках данных доступны в [дереве соответствующего коммита](https://github.com/Loyalsoldier/v2ray-rules-dat/tree/b50a6a4e51d2b65e3630bed7b3d8b91427447180). GeoIP включает данные GeoLite2, созданные [MaxMind](https://www.maxmind.com/). Сведения о генерации GeoIP доступны в [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip).
+**Loyalsoldier/v2ray-rules-dat** — проект распространяется по [GPL‑3.0](licenses/GPL-3.0.txt). Файлы `geoip.dat` и `geosite.dat` взяты из выпуска [`202701012203`](https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202701012203). Скрипты сборки и сведения об источниках данных доступны в [дереве соответствующего коммита](https://github.com/Loyalsoldier/v2ray-rules-dat/tree/752be7fe6bb03fb565970f68b8d8d11e652d65f0). GeoIP включает данные GeoLite2, созданные [MaxMind](https://www.maxmind.com/). Сведения о генерации GeoIP доступны в [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip).
 
 ## Библиотеки Android и изображения
 
