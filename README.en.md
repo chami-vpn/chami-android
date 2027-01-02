@@ -1,7 +1,7 @@
-> [Download the 1.2.5-beta.6 preview](https://github.com/chami-vpn/chami-android/releases/tag/v1.2.5-beta.6) · Install manually. The stable version is shown below.
+> [Stable release 1.3.0](https://github.com/chami-vpn/chami-android/releases/tag/v1.3.0) is newer than the 1.2.5 previews. To get future previews, turn on **Beta releases** in **Settings → About**.
 
 <p align="center">
-  <img src="assets/chami-android.svg" width="100%" alt="ChaMi VPN">
+  <img src="assets/chami-android.svg" width="100%" alt="ChaMi">
 </p>
 
 <p align="center">A VPN client for Android and Android TV<br>with support for modern protocols and flexible traffic routing.</p>
@@ -22,7 +22,7 @@
   <a href="assets/devices-en.png">
     <picture>
       <source media="(max-width: 700px)" srcset="assets/devices-mobile-en.png">
-      <img src="assets/devices-en.png" width="100%" alt="ChaMi VPN home screen on a phone, tablet and Android TV">
+      <img src="assets/devices-en.png" width="100%" alt="ChaMi home screen on a phone, tablet and Android TV">
     </picture>
   </a>
 </p>
@@ -32,7 +32,7 @@
 ### Phone and tablet
 
 1. **Install the app.** Download the APK, open it in **Downloads** and tap **Install**. If prompted, open **Settings**, allow installs from this source and return to the installer.
-2. **Add your subscription.** Copy the link, open ChaMi VPN and tap **Paste from clipboard**. You can also tap **Scan QR code** or **Enter manually**. If you type the link, tap the arrow to submit it.
+2. **Add your subscription.** Copy the link, open ChaMi and tap **Paste from clipboard**. You can also tap **Scan QR code** or **Enter manually**. If you type the link, tap the arrow to submit it.
 3. **Connect.** Tap the power button and approve the Android VPN request the first time you connect. Wait for **Connected**.
 
 Need a subscription? [Try for free](https://chama.cc)
@@ -49,10 +49,10 @@ Need a subscription? [Try for free](https://chama.cc)
 
 First, [add a subscription on your phone](#phone-and-tablet). Connect both devices to the same local network using Wi-Fi or Ethernet.
 
-1. Open ChaMi VPN on your TV. Allow local network access if prompted. Leave the QR code on screen.
-2. On your phone, select **Subscription → Share subscription → Send to TV**. If asked to turn off another VPN, do so and repeat this step.
+1. Open ChaMi on your TV. Allow local network access if prompted. Leave the QR code on screen.
+2. In ChaMi on your phone, tap **…** next to the subscription name and select **Send to TV**. If asked to turn off another VPN, do so and repeat this step.
 3. Allow camera and local network access if prompted. Scan the QR code on your TV and tap **Send**.
-4. On the ChaMi VPN home screen on your TV, select the power button and press **OK** on the remote. Approve the VPN request the first time you connect.
+4. On the ChaMi home screen on your TV, select the power button and press **OK** on the remote. Approve the VPN request the first time you connect.
 
 ---
 
